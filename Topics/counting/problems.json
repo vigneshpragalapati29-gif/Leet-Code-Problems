@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "counting",
+    "name": "Counting",
+    "tagId": "61062"
+  },
+  "updatedAt": "2026-12-10T10:55:51.350Z",
+  "problems": [
+    {
+      "frontendId": "1748",
+      "title": "Sum of Unique Elements",
+      "slug": "sum-of-unique-elements",
+      "problemName": "1748-sum-of-unique-elements",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-unique-elements/",
+      "folderPath": "1748-sum-of-unique-elements/",
+      "readmePath": "1748-sum-of-unique-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1748-sum-of-unique-elements.py",
+          "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.py",
+          "sha": "fe6a253a2f846d0921c1f97da3d08d7cce9ebac8",
+          "lastSyncedAt": "2026-12-10T10:55:51.350Z"
+        }
+      ]
+    }
+  ]
+}

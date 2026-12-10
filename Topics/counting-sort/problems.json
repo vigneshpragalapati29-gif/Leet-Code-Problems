@@ -5,8 +5,28 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-10T10:58:23.456Z",
+  "updatedAt": "2026-12-10T11:00:14.739Z",
   "problems": [
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0561-array-partition.py",
+          "path": "0561-array-partition/0561-array-partition.py",
+          "sha": "98394f444c6f7ee2f01a46dfcc0917f18071b354",
+          "lastSyncedAt": "2026-12-10T11:00:14.739Z"
+        }
+      ]
+    },
     {
       "frontendId": "1051",
       "title": "Height Checker",

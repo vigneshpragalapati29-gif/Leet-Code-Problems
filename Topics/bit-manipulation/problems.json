@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-10T10:55:08.181Z",
+  "updatedAt": "2026-12-10T10:57:49.703Z",
   "problems": [
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "0342-power-of-four/",
+      "readmePath": "0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0342-power-of-four.py",
+          "path": "0342-power-of-four/0342-power-of-four.py",
+          "sha": "3fb372d308c78dc641226d0e29e4f97367293fd2",
+          "lastSyncedAt": "2026-12-10T10:57:49.703Z"
+        }
+      ]
+    },
     {
       "frontendId": "1486",
       "title": "XOR Operation in an Array",

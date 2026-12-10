@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T10:57:49.703Z",
+  "updatedAt": "2026-12-10T10:57:58.339Z",
   "problems": [
     {
       "frontendId": "202",
@@ -104,6 +104,26 @@
           "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.py",
           "sha": "65d8e0b53019e4f81fc86b218c135019ec6986b9",
           "lastSyncedAt": "2026-12-10T10:55:08.181Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2652",
+      "title": "Sum Multiples",
+      "slug": "sum-multiples",
+      "problemName": "2652-sum-multiples",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-multiples/",
+      "folderPath": "2652-sum-multiples/",
+      "readmePath": "2652-sum-multiples/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2652-sum-multiples.py",
+          "path": "2652-sum-multiples/2652-sum-multiples.py",
+          "sha": "52a545ede590b4f48610deeb8e7d0b2e700ce1e3",
+          "lastSyncedAt": "2026-12-10T10:57:58.339Z"
         }
       ]
     }

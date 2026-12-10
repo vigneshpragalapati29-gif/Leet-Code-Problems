@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T10:57:25.372Z",
+  "updatedAt": "2026-12-10T10:57:33.591Z",
   "problems": [
     {
       "frontendId": "74",
@@ -84,6 +84,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "18ac210f145acb7c45a530ff1fdcc62f51543312",
           "lastSyncedAt": "2026-12-10T10:55:33.825Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "0724-find-pivot-index/",
+      "readmePath": "0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0724-find-pivot-index.py",
+          "path": "0724-find-pivot-index/0724-find-pivot-index.py",
+          "sha": "cb04b1c7fb802bb461845ca97a9502d2d3966477",
+          "lastSyncedAt": "2026-12-10T10:57:33.591Z"
         }
       ]
     },

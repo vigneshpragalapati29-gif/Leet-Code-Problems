@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-10T10:58:03.034Z",
+  "updatedAt": "2026-12-10T10:59:55.000Z",
   "problems": [
     {
       "frontendId": "231",
@@ -44,6 +44,26 @@
           "path": "0342-power-of-four/0342-power-of-four.py",
           "sha": "3fb372d308c78dc641226d0e29e4f97367293fd2",
           "lastSyncedAt": "2026-12-10T10:57:49.703Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "problemName": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "folderPath": "1342-number-of-steps-to-reduce-a-number-to-zero/",
+      "readmePath": "1342-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.py",
+          "path": "1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.py",
+          "sha": "c992b95969e420d40a13d4d003e3d71efcdaadd8",
+          "lastSyncedAt": "2026-12-10T10:59:55.000Z"
         }
       ]
     },

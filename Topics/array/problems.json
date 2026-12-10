@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T10:58:37.984Z",
+  "updatedAt": "2026-12-10T10:58:44.483Z",
   "problems": [
     {
       "frontendId": "74",
@@ -84,6 +84,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "18ac210f145acb7c45a530ff1fdcc62f51543312",
           "lastSyncedAt": "2026-12-10T10:55:33.825Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "506",
+      "title": "Relative Ranks",
+      "slug": "relative-ranks",
+      "problemName": "0506-relative-ranks",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/relative-ranks/",
+      "folderPath": "0506-relative-ranks/",
+      "readmePath": "0506-relative-ranks/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0506-relative-ranks.py",
+          "path": "0506-relative-ranks/0506-relative-ranks.py",
+          "sha": "72c58ab98538f439d8b73c60a202f6feba8d6197",
+          "lastSyncedAt": "2026-12-10T10:58:44.483Z"
         }
       ]
     },

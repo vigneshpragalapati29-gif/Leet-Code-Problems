@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T10:56:29.413Z",
+  "updatedAt": "2026-12-10T10:56:35.837Z",
   "problems": [
     {
       "frontendId": "58",
@@ -64,6 +64,26 @@
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.py",
           "sha": "59410d5e925711651b656bc71ec40711ac751655",
           "lastSyncedAt": "2026-12-10T10:56:29.413Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1832",
+      "title": "Check if the Sentence Is Pangram",
+      "slug": "check-if-the-sentence-is-pangram",
+      "problemName": "1832-check-if-the-sentence-is-pangram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-the-sentence-is-pangram/",
+      "folderPath": "1832-check-if-the-sentence-is-pangram/",
+      "readmePath": "1832-check-if-the-sentence-is-pangram/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1832-check-if-the-sentence-is-pangram.py",
+          "path": "1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.py",
+          "sha": "22f7e13d45113199569f340d21d7df724cffa092",
+          "lastSyncedAt": "2026-12-10T10:56:35.837Z"
         }
       ]
     },

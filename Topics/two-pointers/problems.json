@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-10T10:55:17.302Z",
+  "updatedAt": "2026-12-10T10:55:33.825Z",
   "problems": [
     {
       "frontendId": "202",
@@ -24,6 +24,26 @@
           "path": "0202-happy-number/0202-happy-number.py",
           "sha": "e58272042bdf932a699a2098b09d52ac4e49170c",
           "lastSyncedAt": "2026-12-10T10:55:17.302Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "0349-intersection-of-two-arrays/",
+      "readmePath": "0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "18ac210f145acb7c45a530ff1fdcc62f51543312",
+          "lastSyncedAt": "2026-12-10T10:55:33.825Z"
         }
       ]
     }

@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T10:58:23.456Z",
+  "updatedAt": "2026-12-10T10:58:37.984Z",
   "problems": [
     {
       "frontendId": "74",
@@ -124,6 +124,26 @@
           "path": "1051-height-checker/1051-height-checker.py",
           "sha": "c3b1e27078e0bf53e1e6860572d2d16c726e77f3",
           "lastSyncedAt": "2026-12-10T10:58:23.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "1207-unique-number-of-occurrences/",
+      "readmePath": "1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1207-unique-number-of-occurrences.py",
+          "path": "1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.py",
+          "sha": "7862f9205cc2c935d7df90f07e2681ba21d0d663",
+          "lastSyncedAt": "2026-12-10T10:58:37.984Z"
         }
       ]
     },

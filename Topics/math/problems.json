@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T10:59:55.000Z",
+  "updatedAt": "2026-12-10T11:00:01.160Z",
   "problems": [
     {
       "frontendId": "202",
@@ -164,6 +164,26 @@
           "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.py",
           "sha": "65d8e0b53019e4f81fc86b218c135019ec6986b9",
           "lastSyncedAt": "2026-12-10T10:55:08.181Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "2235-add-two-integers/",
+      "readmePath": "2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2235-add-two-integers.py",
+          "path": "2235-add-two-integers/2235-add-two-integers.py",
+          "sha": "c6a82524a61ff588a5166abfe32222ce2d16f264",
+          "lastSyncedAt": "2026-12-10T11:00:01.160Z"
         }
       ]
     },

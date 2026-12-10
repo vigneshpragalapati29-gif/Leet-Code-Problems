@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T10:56:35.837Z",
+  "updatedAt": "2026-12-10T10:56:43.411Z",
   "problems": [
     {
       "frontendId": "58",
@@ -64,6 +64,26 @@
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.py",
           "sha": "59410d5e925711651b656bc71ec40711ac751655",
           "lastSyncedAt": "2026-12-10T10:56:29.413Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1678",
+      "title": "Goal Parser Interpretation",
+      "slug": "goal-parser-interpretation",
+      "problemName": "1678-goal-parser-interpretation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/goal-parser-interpretation/",
+      "folderPath": "1678-goal-parser-interpretation/",
+      "readmePath": "1678-goal-parser-interpretation/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1678-goal-parser-interpretation.py",
+          "path": "1678-goal-parser-interpretation/1678-goal-parser-interpretation.py",
+          "sha": "5de67fa034e42640f587dadf00c38676a2502082",
+          "lastSyncedAt": "2026-12-10T10:56:43.411Z"
         }
       ]
     },

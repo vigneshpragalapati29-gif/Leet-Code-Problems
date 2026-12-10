@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T10:56:35.837Z",
+  "updatedAt": "2026-12-10T10:57:05.013Z",
   "problems": [
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "0169-majority-element/0169-majority-element.py",
+          "sha": "d8596327400221bfd5ed33abcc99e8deff84e9e6",
+          "lastSyncedAt": "2026-12-10T10:57:05.013Z"
+        }
+      ]
+    },
     {
       "frontendId": "202",
       "title": "Happy Number",

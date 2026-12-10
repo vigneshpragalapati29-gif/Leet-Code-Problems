@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bit-manipulation",
+    "name": "Bit Manipulation",
+    "tagId": "19"
+  },
+  "updatedAt": "2026-12-10T10:55:08.181Z",
+  "problems": [
+    {
+      "frontendId": "1486",
+      "title": "XOR Operation in an Array",
+      "slug": "xor-operation-in-an-array",
+      "problemName": "1486-xor-operation-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/xor-operation-in-an-array/",
+      "folderPath": "1486-xor-operation-in-an-array/",
+      "readmePath": "1486-xor-operation-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1486-xor-operation-in-an-array.py",
+          "path": "1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.py",
+          "sha": "65d8e0b53019e4f81fc86b218c135019ec6986b9",
+          "lastSyncedAt": "2026-12-10T10:55:08.181Z"
+        }
+      ]
+    }
+  ]
+}

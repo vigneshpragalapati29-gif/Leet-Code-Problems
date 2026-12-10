@@ -1,4 +1,4 @@
-<h2><a href="https://leetcode.com/problems/maximum-product-of-three-numbers">628. Maximum Product of Three Numbers</a></h2><h3>Easy</h3><hr><p>You are given an integer array <code>nums</code>.</p>
+<h2><a href="https://leetcode.com/problems/maximum-product-of-three-numbers/">628. Maximum Product of Three Numbers</a></h2><h3>Easy</h3><hr><p>You are given an integer array <code>nums</code>.</p>
 
 <p>Find three numbers whose product is <strong>maximum</strong> and return the <strong>maximum</strong> product.</p>
 
@@ -6,13 +6,13 @@
 <p><strong class="example">Example 1:</strong></p>
 
 <div class="example-block">
-<p><strong>Input:</strong> <span class="example-io">nums = [1,2,3]</span></p>
+<p><strong>Input:</strong> <span class="example-io">nums = [1,2,-3]</span></p>
 
-<p><strong>Output:</strong> <span class="example-io">6</span></p>
+<p><strong>Output:</strong> <span class="example-io">-6</span></p>
 
 <p><strong>Explanation:</strong></p>
 
-<p>The only three numbers are 1, 2, and 3, so the maximum product is <code>1 * 2 * 3 = 6</code>.</p>
+<p>The only three numbers are 1, 2, and -3, so the maximum product is <code>1 * 2 * -3 = -6</code>.</p>
 </div>
 
 <p><strong class="example">Example 2:</strong></p>

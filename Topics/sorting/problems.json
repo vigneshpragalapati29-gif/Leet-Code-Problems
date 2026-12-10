@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T11:00:14.739Z",
+  "updatedAt": "2026-12-10T11:00:27.569Z",
   "problems": [
     {
       "frontendId": "169",
@@ -104,6 +104,26 @@
           "path": "0561-array-partition/0561-array-partition.py",
           "sha": "98394f444c6f7ee2f01a46dfcc0917f18071b354",
           "lastSyncedAt": "2026-12-10T11:00:14.739Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "628",
+      "title": "Maximum Product of Three Numbers",
+      "slug": "maximum-product-of-three-numbers",
+      "problemName": "0628-maximum-product-of-three-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-numbers/",
+      "folderPath": "0628-maximum-product-of-three-numbers/",
+      "readmePath": "0628-maximum-product-of-three-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0628-maximum-product-of-three-numbers.py",
+          "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.py",
+          "sha": "69bab869e6b46e299d057d21e6b7a4268b0373df",
+          "lastSyncedAt": "2026-12-10T11:00:27.569Z"
         }
       ]
     },

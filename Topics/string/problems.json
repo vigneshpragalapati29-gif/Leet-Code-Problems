@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T10:56:43.411Z",
+  "updatedAt": "2026-12-10T10:56:47.631Z",
   "problems": [
     {
       "frontendId": "58",
@@ -44,6 +44,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py",
           "sha": "5082db6c0034bbdf592fd3fc6d42f7e6831dd862",
           "lastSyncedAt": "2026-12-10T10:56:21.646Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "345",
+      "title": "Reverse Vowels of a String",
+      "slug": "reverse-vowels-of-a-string",
+      "problemName": "0345-reverse-vowels-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-vowels-of-a-string/",
+      "folderPath": "0345-reverse-vowels-of-a-string/",
+      "readmePath": "0345-reverse-vowels-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0345-reverse-vowels-of-a-string.py",
+          "path": "0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.py",
+          "sha": "c96ec9f7dbf8fc9f53de8790bc7c1d285875db66",
+          "lastSyncedAt": "2026-12-10T10:56:47.631Z"
         }
       ]
     },

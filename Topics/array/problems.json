@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T11:00:27.569Z",
+  "updatedAt": "2026-12-10T11:00:37.218Z",
   "problems": [
     {
       "frontendId": "74",
@@ -104,6 +104,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "18ac210f145acb7c45a530ff1fdcc62f51543312",
           "lastSyncedAt": "2026-12-10T10:55:33.825Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "problemName": "0485-max-consecutive-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "0485-max-consecutive-ones/",
+      "readmePath": "0485-max-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0485-max-consecutive-ones.py",
+          "path": "0485-max-consecutive-ones/0485-max-consecutive-ones.py",
+          "sha": "f383c362b31866d8a7fe2e58fe088d4496afa5bf",
+          "lastSyncedAt": "2026-12-10T11:00:37.218Z"
         }
       ]
     },

@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-10T10:55:33.825Z",
+  "updatedAt": "2026-12-10T10:56:21.646Z",
   "problems": [
+    {
+      "frontendId": "151",
+      "title": "Reverse Words in a String",
+      "slug": "reverse-words-in-a-string",
+      "problemName": "0151-reverse-words-in-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string/",
+      "folderPath": "0151-reverse-words-in-a-string/",
+      "readmePath": "0151-reverse-words-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0151-reverse-words-in-a-string.py",
+          "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py",
+          "sha": "5082db6c0034bbdf592fd3fc6d42f7e6831dd862",
+          "lastSyncedAt": "2026-12-10T10:56:21.646Z"
+        }
+      ]
+    },
     {
       "frontendId": "202",
       "title": "Happy Number",

@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:36:08.877Z",
+  "updatedAt": "2026-12-11T13:37:05.900Z",
   "problems": [
     {
       "frontendId": "49",
@@ -44,6 +44,26 @@
           "path": "0058-length-of-last-word/0058-length-of-last-word.py",
           "sha": "b8e122b4e62e9192bd5ce6436cb638f19f90182f",
           "lastSyncedAt": "2026-12-11T13:16:49.065Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "93",
+      "title": "Restore IP Addresses",
+      "slug": "restore-ip-addresses",
+      "problemName": "0093-restore-ip-addresses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/restore-ip-addresses/",
+      "folderPath": "0093-restore-ip-addresses/",
+      "readmePath": "0093-restore-ip-addresses/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0093-restore-ip-addresses.py",
+          "path": "0093-restore-ip-addresses/0093-restore-ip-addresses.py",
+          "sha": "df757faa4882337f302bd27a852a5d9f59aa4fe1",
+          "lastSyncedAt": "2026-12-11T13:37:05.900Z"
         }
       ]
     },

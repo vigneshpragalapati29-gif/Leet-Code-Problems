@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:37:21.118Z",
+  "updatedAt": "2026-12-11T13:38:15.788Z",
   "problems": [
+    {
+      "frontendId": "38",
+      "title": "Count and Say",
+      "slug": "count-and-say",
+      "problemName": "0038-count-and-say",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-and-say/",
+      "folderPath": "0038-count-and-say/",
+      "readmePath": "0038-count-and-say/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0038-count-and-say.py",
+          "path": "0038-count-and-say/0038-count-and-say.py",
+          "sha": "12bfdc53988e77c8b411ae5fc99c826dbb604c74",
+          "lastSyncedAt": "2026-12-11T13:38:15.788Z"
+        }
+      ]
+    },
     {
       "frontendId": "49",
       "title": "Group Anagrams",

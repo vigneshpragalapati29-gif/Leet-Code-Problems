@@ -5,8 +5,28 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-11T13:40:19.264Z",
+  "updatedAt": "2026-12-11T13:41:34.930Z",
   "problems": [
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "0042-trapping-rain-water/",
+      "readmePath": "0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0042-trapping-rain-water.py",
+          "path": "0042-trapping-rain-water/0042-trapping-rain-water.py",
+          "sha": "5b06022602c18c01afce096a34a489c33793bbae",
+          "lastSyncedAt": "2026-12-11T13:41:34.930Z"
+        }
+      ]
+    },
     {
       "frontendId": "84",
       "title": "Largest Rectangle in Histogram",

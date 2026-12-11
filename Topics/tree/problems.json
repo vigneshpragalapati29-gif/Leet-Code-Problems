@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-11T13:30:21.285Z",
+  "updatedAt": "2026-12-11T13:30:33.821Z",
   "problems": [
+    {
+      "frontendId": "111",
+      "title": "Minimum Depth of Binary Tree",
+      "slug": "minimum-depth-of-binary-tree",
+      "problemName": "0111-minimum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+      "folderPath": "0111-minimum-depth-of-binary-tree/",
+      "readmePath": "0111-minimum-depth-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0111-minimum-depth-of-binary-tree.py",
+          "path": "0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.py",
+          "sha": "e09d21aa22441a4b8796ebb0949d195b519a74c6",
+          "lastSyncedAt": "2026-12-11T13:30:33.821Z"
+        }
+      ]
+    },
     {
       "frontendId": "112",
       "title": "Path Sum",

@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-11T13:58:55.447Z",
+  "updatedAt": "2026-12-11T14:00:20.383Z",
   "problems": [
     {
       "frontendId": "20",
@@ -223,7 +223,7 @@
           "filename": "0150-evaluate-reverse-polish-notation.java",
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "3ee6ba87187177a7ac6de99b6e221e3690f00716",
-          "lastSyncedAt": "2026-12-11T13:24:46.029Z"
+          "lastSyncedAt": "2026-12-11T14:00:20.383Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:39:00.338Z",
+  "updatedAt": "2026-12-11T13:41:02.977Z",
   "problems": [
     {
       "frontendId": "9",
@@ -84,6 +84,26 @@
           "path": "0050-powx-n/0050-powx-n.py",
           "sha": "19bcdf73cf2e550c8e0bb1a507753f1a3dd2679d",
           "lastSyncedAt": "2026-12-11T13:33:22.660Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "60",
+      "title": "Permutation Sequence",
+      "slug": "permutation-sequence",
+      "problemName": "0060-permutation-sequence",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/permutation-sequence/",
+      "folderPath": "0060-permutation-sequence/",
+      "readmePath": "0060-permutation-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0060-permutation-sequence.py",
+          "path": "0060-permutation-sequence/0060-permutation-sequence.py",
+          "sha": "0bde2c1bd15d17e8d8f6bea1e668a767fd54f47b",
+          "lastSyncedAt": "2026-12-11T13:41:02.977Z"
         }
       ]
     },

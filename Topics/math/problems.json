@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:23:37.690Z",
+  "updatedAt": "2026-12-11T13:23:54.295Z",
   "problems": [
     {
       "frontendId": "9",
@@ -103,7 +103,7 @@
           "filename": "0189-rotate-array.java",
           "path": "0189-rotate-array/0189-rotate-array.java",
           "sha": "3a939f038d48e6f7404114d5601a13103ff4979e",
-          "lastSyncedAt": "2026-12-11T13:14:48.700Z"
+          "lastSyncedAt": "2026-12-11T13:23:54.295Z"
         }
       ]
     },

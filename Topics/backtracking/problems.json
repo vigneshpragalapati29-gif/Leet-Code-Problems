@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-11T13:36:34.810Z",
+  "updatedAt": "2026-12-11T13:37:05.900Z",
   "problems": [
     {
       "frontendId": "46",
@@ -64,6 +64,26 @@
           "path": "0051-n-queens/0051-n-queens.py",
           "sha": "12f53e09015bf7250a2bf776c8a071ba6cd5120b",
           "lastSyncedAt": "2026-12-11T13:33:08.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "93",
+      "title": "Restore IP Addresses",
+      "slug": "restore-ip-addresses",
+      "problemName": "0093-restore-ip-addresses",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/restore-ip-addresses/",
+      "folderPath": "0093-restore-ip-addresses/",
+      "readmePath": "0093-restore-ip-addresses/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0093-restore-ip-addresses.py",
+          "path": "0093-restore-ip-addresses/0093-restore-ip-addresses.py",
+          "sha": "df757faa4882337f302bd27a852a5d9f59aa4fe1",
+          "lastSyncedAt": "2026-12-11T13:37:05.900Z"
         }
       ]
     },

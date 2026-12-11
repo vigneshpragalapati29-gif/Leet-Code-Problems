@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:41:51.416Z",
+  "updatedAt": "2026-12-11T13:43:41.198Z",
   "problems": [
+    {
+      "frontendId": "17",
+      "title": "Letter Combinations of a Phone Number",
+      "slug": "letter-combinations-of-a-phone-number",
+      "problemName": "0017-letter-combinations-of-a-phone-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+      "folderPath": "0017-letter-combinations-of-a-phone-number/",
+      "readmePath": "0017-letter-combinations-of-a-phone-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0017-letter-combinations-of-a-phone-number.py",
+          "path": "0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.py",
+          "sha": "a366ddea43e1f6849e4899b4279713c3c65457bc",
+          "lastSyncedAt": "2026-12-11T13:43:41.198Z"
+        }
+      ]
+    },
     {
       "frontendId": "36",
       "title": "Valid Sudoku",

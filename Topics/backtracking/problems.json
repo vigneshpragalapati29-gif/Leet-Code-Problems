@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-11T13:37:31.200Z",
+  "updatedAt": "2026-12-11T13:37:43.442Z",
   "problems": [
     {
       "frontendId": "46",
@@ -64,6 +64,26 @@
           "path": "0051-n-queens/0051-n-queens.py",
           "sha": "12f53e09015bf7250a2bf776c8a071ba6cd5120b",
           "lastSyncedAt": "2026-12-11T13:33:08.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "89",
+      "title": "Gray Code",
+      "slug": "gray-code",
+      "problemName": "0089-gray-code",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/gray-code/",
+      "folderPath": "0089-gray-code/",
+      "readmePath": "0089-gray-code/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0089-gray-code.py",
+          "path": "0089-gray-code/0089-gray-code.py",
+          "sha": "7c7ed658658ec2ae0414d98c6ece91063a1bd550",
+          "lastSyncedAt": "2026-12-11T13:37:43.442Z"
         }
       ]
     },

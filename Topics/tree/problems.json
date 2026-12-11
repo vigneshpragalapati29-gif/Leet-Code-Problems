@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-11T14:03:32.272Z",
+  "updatedAt": "2026-12-11T14:03:48.933Z",
   "problems": [
     {
       "frontendId": "94",
@@ -343,7 +343,7 @@
           "filename": "0114-flatten-binary-tree-to-linked-list.py",
           "path": "0114-flatten-binary-tree-to-linked-list/0114-flatten-binary-tree-to-linked-list.py",
           "sha": "2ba7ee537232fbcf637d8189fbca8f66d107eff4",
-          "lastSyncedAt": "2026-12-11T13:29:45.131Z"
+          "lastSyncedAt": "2026-12-11T14:03:48.933Z"
         }
       ]
     },

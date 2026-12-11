@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:13:03.735Z",
+  "updatedAt": "2026-12-11T13:13:11.691Z",
   "problems": [
     {
       "frontendId": "58",
@@ -184,6 +184,26 @@
           "path": "0917-reverse-only-letters/0917-reverse-only-letters.py",
           "sha": "59410d5e925711651b656bc71ec40711ac751655",
           "lastSyncedAt": "2026-12-11T13:06:06.262Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1108",
+      "title": "Defanging an IP Address",
+      "slug": "defanging-an-ip-address",
+      "problemName": "1108-defanging-an-ip-address",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/defanging-an-ip-address/",
+      "folderPath": "1108-defanging-an-ip-address/",
+      "readmePath": "1108-defanging-an-ip-address/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1108-defanging-an-ip-address.py",
+          "path": "1108-defanging-an-ip-address/1108-defanging-an-ip-address.py",
+          "sha": "49131d031b9be1ac5a25f6a235d3adec3bc86482",
+          "lastSyncedAt": "2026-12-11T13:13:11.691Z"
         }
       ]
     },

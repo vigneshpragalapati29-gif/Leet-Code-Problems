@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "enumeration",
+    "name": "Enumeration",
+    "tagId": "61066"
+  },
+  "updatedAt": "2026-12-11T13:11:14.022Z",
+  "problems": [
+    {
+      "frontendId": "1952",
+      "title": "Three Divisors",
+      "slug": "three-divisors",
+      "problemName": "1952-three-divisors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-divisors/",
+      "folderPath": "1952-three-divisors/",
+      "readmePath": "1952-three-divisors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1952-three-divisors.py",
+          "path": "1952-three-divisors/1952-three-divisors.py",
+          "sha": "d243dc6b97a21f284c5784ea43bbd6460aed9f88",
+          "lastSyncedAt": "2026-12-11T13:11:14.022Z"
+        }
+      ]
+    }
+  ]
+}

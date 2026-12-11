@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:21:47.237Z",
+  "updatedAt": "2026-12-11T13:22:45.082Z",
   "problems": [
     {
       "frontendId": "58",
@@ -363,7 +363,7 @@
           "filename": "2114-maximum-number-of-words-found-in-sentences.py",
           "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.py",
           "sha": "8c80c7f7ba21c4c25443e547921e27ecab6ceea0",
-          "lastSyncedAt": "2026-12-11T13:12:54.613Z"
+          "lastSyncedAt": "2026-12-11T13:22:45.082Z"
         }
       ]
     },

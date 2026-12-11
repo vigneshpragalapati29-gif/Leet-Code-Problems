@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:08:49.693Z",
+  "updatedAt": "2026-12-11T13:11:31.894Z",
   "problems": [
     {
       "frontendId": "58",
@@ -184,6 +184,26 @@
           "path": "1678-goal-parser-interpretation/1678-goal-parser-interpretation.py",
           "sha": "5de67fa034e42640f587dadf00c38676a2502082",
           "lastSyncedAt": "2026-12-11T13:06:18.878Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1773",
+      "title": "Count Items Matching a Rule",
+      "slug": "count-items-matching-a-rule",
+      "problemName": "1773-count-items-matching-a-rule",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-items-matching-a-rule/",
+      "folderPath": "1773-count-items-matching-a-rule/",
+      "readmePath": "1773-count-items-matching-a-rule/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1773-count-items-matching-a-rule.py",
+          "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.py",
+          "sha": "f0b7d9b5d5d6d27f5ce7579a8fb85e7e49e5ea59",
+          "lastSyncedAt": "2026-12-11T13:11:31.894Z"
         }
       ]
     },

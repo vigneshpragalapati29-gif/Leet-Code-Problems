@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:10:38.370Z",
+  "updatedAt": "2026-12-11T13:11:31.894Z",
   "problems": [
     {
       "frontendId": "66",
@@ -504,6 +504,26 @@
           "path": "1748-sum-of-unique-elements/1748-sum-of-unique-elements.py",
           "sha": "fe6a253a2f846d0921c1f97da3d08d7cce9ebac8",
           "lastSyncedAt": "2026-12-11T13:05:39.235Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1773",
+      "title": "Count Items Matching a Rule",
+      "slug": "count-items-matching-a-rule",
+      "problemName": "1773-count-items-matching-a-rule",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-items-matching-a-rule/",
+      "folderPath": "1773-count-items-matching-a-rule/",
+      "readmePath": "1773-count-items-matching-a-rule/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1773-count-items-matching-a-rule.py",
+          "path": "1773-count-items-matching-a-rule/1773-count-items-matching-a-rule.py",
+          "sha": "f0b7d9b5d5d6d27f5ce7579a8fb85e7e49e5ea59",
+          "lastSyncedAt": "2026-12-11T13:11:31.894Z"
         }
       ]
     },

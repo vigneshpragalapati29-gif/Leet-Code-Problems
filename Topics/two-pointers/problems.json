@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T13:06:40.837Z",
+  "updatedAt": "2026-12-11T13:09:43.673Z",
   "problems": [
     {
       "frontendId": "151",
@@ -44,6 +44,26 @@
           "path": "0202-happy-number/0202-happy-number.py",
           "sha": "e58272042bdf932a699a2098b09d52ac4e49170c",
           "lastSyncedAt": "2026-12-11T13:04:25.817Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0287-find-the-duplicate-number.py",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.py",
+          "sha": "88c580f76ecb5ae18f7d5d9afc5605c0684982d5",
+          "lastSyncedAt": "2026-12-11T13:09:43.673Z"
         }
       ]
     },

@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-11T13:37:43.442Z",
+  "updatedAt": "2026-12-11T13:38:06.854Z",
   "problems": [
+    {
+      "frontendId": "39",
+      "title": "Combination Sum",
+      "slug": "combination-sum",
+      "problemName": "0039-combination-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/combination-sum/",
+      "folderPath": "0039-combination-sum/",
+      "readmePath": "0039-combination-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0039-combination-sum.py",
+          "path": "0039-combination-sum/0039-combination-sum.py",
+          "sha": "604f8286f7e49ea411e094bb67dc36e3ce8f5278",
+          "lastSyncedAt": "2026-12-11T13:38:06.854Z"
+        }
+      ]
+    },
     {
       "frontendId": "46",
       "title": "Permutations",

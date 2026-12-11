@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T13:35:36.616Z",
+  "updatedAt": "2026-12-11T13:37:31.200Z",
   "problems": [
+    {
+      "frontendId": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "problemName": "0090-subsets-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+      "folderPath": "0090-subsets-ii/",
+      "readmePath": "0090-subsets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0090-subsets-ii.py",
+          "path": "0090-subsets-ii/0090-subsets-ii.py",
+          "sha": "4917680667b458c4cf5fd746073aa719ee8d4f8c",
+          "lastSyncedAt": "2026-12-11T13:37:31.200Z"
+        }
+      ]
+    },
     {
       "frontendId": "137",
       "title": "Single Number II",

@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:35:04.034Z",
+  "updatedAt": "2026-12-11T13:36:08.877Z",
   "problems": [
     {
       "frontendId": "9",
@@ -124,6 +124,26 @@
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "3ee6ba87187177a7ac6de99b6e221e3690f00716",
           "lastSyncedAt": "2026-12-11T13:24:46.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "0171-excel-sheet-column-number/",
+      "readmePath": "0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0171-excel-sheet-column-number.py",
+          "path": "0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
+          "sha": "04cce61b96bff819a82fd5ddb00d82f774811e24",
+          "lastSyncedAt": "2026-12-11T13:36:08.877Z"
         }
       ]
     },

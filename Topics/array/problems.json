@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:12:15.828Z",
+  "updatedAt": "2026-12-11T13:12:23.977Z",
   "problems": [
     {
       "frontendId": "66",
@@ -624,6 +624,26 @@
           "path": "2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.py",
           "sha": "122551428e33a4ee757da37fe0929667663cd113",
           "lastSyncedAt": "2026-12-11T13:10:00.015Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4056",
+      "title": "Number of Intersecting Interval Pairs I",
+      "slug": "number-of-intersecting-interval-pairs-i",
+      "problemName": "4056-number-of-intersecting-interval-pairs-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-intersecting-interval-pairs-i/",
+      "folderPath": "4056-number-of-intersecting-interval-pairs-i/",
+      "readmePath": "4056-number-of-intersecting-interval-pairs-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4056-number-of-intersecting-interval-pairs-i.py",
+          "path": "4056-number-of-intersecting-interval-pairs-i/4056-number-of-intersecting-interval-pairs-i.py",
+          "sha": "a48ce5c577049217ee629e7d84b5360fa0698b04",
+          "lastSyncedAt": "2026-12-11T13:12:23.977Z"
         }
       ]
     }

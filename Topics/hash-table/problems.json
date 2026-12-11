@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T14:04:56.644Z",
+  "updatedAt": "2026-12-11T14:05:07.887Z",
   "problems": [
     {
       "frontendId": "1",
@@ -203,7 +203,7 @@
           "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
           "path": "0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
           "sha": "fdaf156e37f06bcaab20a98d0bf4a989e88dde8b",
-          "lastSyncedAt": "2026-12-11T13:31:49.087Z"
+          "lastSyncedAt": "2026-12-11T14:05:07.887Z"
         }
       ]
     },

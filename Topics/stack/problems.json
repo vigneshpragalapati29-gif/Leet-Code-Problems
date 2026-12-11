@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-11T13:29:45.131Z",
+  "updatedAt": "2026-12-11T13:34:36.266Z",
   "problems": [
     {
       "frontendId": "114",
@@ -104,6 +104,26 @@
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "3ee6ba87187177a7ac6de99b6e221e3690f00716",
           "lastSyncedAt": "2026-12-11T13:24:46.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0155-min-stack.py",
+          "path": "0155-min-stack/0155-min-stack.py",
+          "sha": "a99cc1c7c7a76ae2d53baa27303234e7e158c2a4",
+          "lastSyncedAt": "2026-12-11T13:34:36.266Z"
         }
       ]
     },

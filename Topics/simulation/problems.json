@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-11T13:21:17.495Z",
+  "updatedAt": "2026-12-11T13:22:05.631Z",
   "problems": [
     {
       "frontendId": "258",
@@ -63,7 +63,7 @@
           "filename": "1389-create-target-array-in-the-given-order.py",
           "path": "1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.py",
           "sha": "013f4961d85286ec293d4e8eb816f2c2b4700291",
-          "lastSyncedAt": "2026-12-11T13:11:56.983Z"
+          "lastSyncedAt": "2026-12-11T13:22:05.631Z"
         }
       ]
     },

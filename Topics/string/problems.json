@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:44:38.573Z",
+  "updatedAt": "2026-12-11T13:44:51.110Z",
   "problems": [
+    {
+      "frontendId": "8",
+      "title": "String to Integer (atoi)",
+      "slug": "string-to-integer-atoi",
+      "problemName": "0008-string-to-integer-atoi",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-to-integer-atoi/",
+      "folderPath": "0008-string-to-integer-atoi/",
+      "readmePath": "0008-string-to-integer-atoi/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0008-string-to-integer-atoi.py",
+          "path": "0008-string-to-integer-atoi/0008-string-to-integer-atoi.py",
+          "sha": "93516c7aed944afcdea0b4fd3338716ea88637ef",
+          "lastSyncedAt": "2026-12-11T13:44:51.110Z"
+        }
+      ]
+    },
     {
       "frontendId": "10",
       "title": "Regular Expression Matching",

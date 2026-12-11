@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T13:40:00.429Z",
+  "updatedAt": "2026-12-11T13:41:21.857Z",
   "problems": [
+    {
+      "frontendId": "44",
+      "title": "Wildcard Matching",
+      "slug": "wildcard-matching",
+      "problemName": "0044-wildcard-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/wildcard-matching/",
+      "folderPath": "0044-wildcard-matching/",
+      "readmePath": "0044-wildcard-matching/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0044-wildcard-matching.py",
+          "path": "0044-wildcard-matching/0044-wildcard-matching.py",
+          "sha": "4835af92d981272dec935aabe0fc08dbeba5c9d1",
+          "lastSyncedAt": "2026-12-11T13:41:21.857Z"
+        }
+      ]
+    },
     {
       "frontendId": "45",
       "title": "Jump Game II",

@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:44:51.110Z",
+  "updatedAt": "2026-12-11T13:45:03.922Z",
   "problems": [
+    {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "problemName": "0006-zigzag-conversion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+      "folderPath": "0006-zigzag-conversion/",
+      "readmePath": "0006-zigzag-conversion/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0006-zigzag-conversion.cpp",
+          "path": "0006-zigzag-conversion/0006-zigzag-conversion.cpp",
+          "sha": "02fdf82d736d31c8f359890166b60ddfe5251d4e",
+          "lastSyncedAt": "2026-12-11T13:45:03.922Z"
+        }
+      ]
+    },
     {
       "frontendId": "8",
       "title": "String to Integer (atoi)",

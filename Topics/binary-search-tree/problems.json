@@ -5,8 +5,28 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-12-11T13:36:18.729Z",
+  "updatedAt": "2026-12-11T13:36:34.810Z",
   "problems": [
+    {
+      "frontendId": "95",
+      "title": "Unique Binary Search Trees II",
+      "slug": "unique-binary-search-trees-ii",
+      "problemName": "0095-unique-binary-search-trees-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+      "folderPath": "0095-unique-binary-search-trees-ii/",
+      "readmePath": "0095-unique-binary-search-trees-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0095-unique-binary-search-trees-ii.py",
+          "path": "0095-unique-binary-search-trees-ii/0095-unique-binary-search-trees-ii.py",
+          "sha": "d420fb6f526b44c7668a593524cacaf41164bf17",
+          "lastSyncedAt": "2026-12-11T13:36:34.810Z"
+        }
+      ]
+    },
     {
       "frontendId": "96",
       "title": "Unique Binary Search Trees",

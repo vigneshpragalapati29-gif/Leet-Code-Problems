@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-11T13:59:12.868Z",
+  "updatedAt": "2026-12-11T13:59:18.915Z",
   "problems": [
     {
       "frontendId": "4",
@@ -183,7 +183,7 @@
           "filename": "0190-reverse-bits.java",
           "path": "0190-reverse-bits/0190-reverse-bits.java",
           "sha": "2ce58ae92e01ff1f7f29def3c940fe3beb3e6eeb",
-          "lastSyncedAt": "2026-12-11T13:23:50.024Z"
+          "lastSyncedAt": "2026-12-11T13:59:18.915Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T13:07:30.539Z",
+  "updatedAt": "2026-12-11T13:07:40.147Z",
   "problems": [
     {
       "frontendId": "231",
@@ -23,7 +23,7 @@
           "filename": "0231-power-of-two.py",
           "path": "0231-power-of-two/0231-power-of-two.py",
           "sha": "4192843475a9edd4984a7c8f916b495fafa3bcac",
-          "lastSyncedAt": "2026-12-10T10:58:03.034Z"
+          "lastSyncedAt": "2026-12-11T13:07:40.147Z"
         }
       ]
     },

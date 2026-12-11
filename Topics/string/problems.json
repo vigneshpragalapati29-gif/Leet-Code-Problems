@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:27:14.301Z",
+  "updatedAt": "2026-12-11T13:27:40.955Z",
   "problems": [
     {
       "frontendId": "58",
@@ -24,6 +24,26 @@
           "path": "0058-length-of-last-word/0058-length-of-last-word.py",
           "sha": "b8e122b4e62e9192bd5ce6436cb638f19f90182f",
           "lastSyncedAt": "2026-12-11T13:16:49.065Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "139",
+      "title": "Word Break",
+      "slug": "word-break",
+      "problemName": "0139-word-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-break/",
+      "folderPath": "0139-word-break/",
+      "readmePath": "0139-word-break/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0139-word-break.java",
+          "path": "0139-word-break/0139-word-break.java",
+          "sha": "99689e80baefde5a410a8d2f5e0f28362baf3dd2",
+          "lastSyncedAt": "2026-12-11T13:27:40.955Z"
         }
       ]
     },

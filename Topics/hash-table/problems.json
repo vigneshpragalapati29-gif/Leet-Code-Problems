@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:38:21.492Z",
+  "updatedAt": "2026-12-11T13:40:33.776Z",
   "problems": [
     {
       "frontendId": "36",
@@ -44,6 +44,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.py",
           "sha": "f00209898d8228e46171b9217b8c11fb980d3f2a",
           "lastSyncedAt": "2026-12-11T13:33:32.362Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "problemName": "0076-minimum-window-substring",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+      "folderPath": "0076-minimum-window-substring/",
+      "readmePath": "0076-minimum-window-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0076-minimum-window-substring.py",
+          "path": "0076-minimum-window-substring/0076-minimum-window-substring.py",
+          "sha": "293933a5cf3d86527534c12f90a7f1280c825883",
+          "lastSyncedAt": "2026-12-11T13:40:33.776Z"
         }
       ]
     },

@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-11T13:30:05.334Z",
+  "updatedAt": "2026-12-11T13:33:08.722Z",
   "problems": [
+    {
+      "frontendId": "51",
+      "title": "N-Queens",
+      "slug": "n-queens",
+      "problemName": "0051-n-queens",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens/",
+      "folderPath": "0051-n-queens/",
+      "readmePath": "0051-n-queens/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0051-n-queens.py",
+          "path": "0051-n-queens/0051-n-queens.py",
+          "sha": "12f53e09015bf7250a2bf776c8a071ba6cd5120b",
+          "lastSyncedAt": "2026-12-11T13:33:08.722Z"
+        }
+      ]
+    },
     {
       "frontendId": "113",
       "title": "Path Sum II",

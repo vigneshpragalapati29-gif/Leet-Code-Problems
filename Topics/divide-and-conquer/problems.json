@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-11T13:52:34.832Z",
+  "updatedAt": "2026-12-11T13:59:12.868Z",
   "problems": [
     {
       "frontendId": "4",
@@ -203,7 +203,7 @@
           "filename": "0191-number-of-1-bits.java",
           "path": "0191-number-of-1-bits/0191-number-of-1-bits.java",
           "sha": "c8ba11ce1c2d9a37e1c31e7190631d46340cca45",
-          "lastSyncedAt": "2026-12-11T13:23:44.637Z"
+          "lastSyncedAt": "2026-12-11T13:59:12.868Z"
         }
       ]
     }

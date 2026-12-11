@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-11T13:32:18.920Z",
+  "updatedAt": "2026-12-11T13:32:30.394Z",
   "problems": [
+    {
+      "frontendId": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "problemName": "0101-symmetric-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+      "folderPath": "0101-symmetric-tree/",
+      "readmePath": "0101-symmetric-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0101-symmetric-tree.py",
+          "path": "0101-symmetric-tree/0101-symmetric-tree.py",
+          "sha": "e66e3f6e4a3a97b4b791e463d70ecfbf0339d9e3",
+          "lastSyncedAt": "2026-12-11T13:32:30.394Z"
+        }
+      ]
+    },
     {
       "frontendId": "103",
       "title": "Binary Tree Zigzag Level Order Traversal",

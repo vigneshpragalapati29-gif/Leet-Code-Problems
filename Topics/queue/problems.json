@@ -5,8 +5,28 @@
     "name": "Queue",
     "tagId": "34"
   },
-  "updatedAt": "2026-12-11T13:18:58.421Z",
+  "updatedAt": "2026-12-11T13:35:25.458Z",
   "problems": [
+    {
+      "frontendId": "225",
+      "title": "Implement Stack using Queues",
+      "slug": "implement-stack-using-queues",
+      "problemName": "0225-implement-stack-using-queues",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-stack-using-queues/",
+      "folderPath": "0225-implement-stack-using-queues/",
+      "readmePath": "0225-implement-stack-using-queues/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0225-implement-stack-using-queues.py",
+          "path": "0225-implement-stack-using-queues/0225-implement-stack-using-queues.py",
+          "sha": "1c5c63cbf7caad80a93fdf7f56a250bc73cd8754",
+          "lastSyncedAt": "2026-12-11T13:35:25.458Z"
+        }
+      ]
+    },
     {
       "frontendId": "387",
       "title": "First Unique Character in a String",

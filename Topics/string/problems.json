@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:44:27.715Z",
+  "updatedAt": "2026-12-11T13:44:38.573Z",
   "problems": [
+    {
+      "frontendId": "10",
+      "title": "Regular Expression Matching",
+      "slug": "regular-expression-matching",
+      "problemName": "0010-regular-expression-matching",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/regular-expression-matching/",
+      "folderPath": "0010-regular-expression-matching/",
+      "readmePath": "0010-regular-expression-matching/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0010-regular-expression-matching.py",
+          "path": "0010-regular-expression-matching/0010-regular-expression-matching.py",
+          "sha": "d2ccd5c7b199826c1e4762779c5f79b42b4f1d06",
+          "lastSyncedAt": "2026-12-11T13:44:38.573Z"
+        }
+      ]
+    },
     {
       "frontendId": "12",
       "title": "Integer to Roman",

@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:27:14.301Z",
+  "updatedAt": "2026-12-11T13:27:40.955Z",
   "problems": [
+    {
+      "frontendId": "139",
+      "title": "Word Break",
+      "slug": "word-break",
+      "problemName": "0139-word-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/word-break/",
+      "folderPath": "0139-word-break/",
+      "readmePath": "0139-word-break/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0139-word-break.java",
+          "path": "0139-word-break/0139-word-break.java",
+          "sha": "99689e80baefde5a410a8d2f5e0f28362baf3dd2",
+          "lastSyncedAt": "2026-12-11T13:27:40.955Z"
+        }
+      ]
+    },
     {
       "frontendId": "140",
       "title": "Word Break II",

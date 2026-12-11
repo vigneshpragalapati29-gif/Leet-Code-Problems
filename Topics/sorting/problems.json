@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T13:18:18.406Z",
+  "updatedAt": "2026-12-11T13:18:34.316Z",
   "problems": [
     {
       "frontendId": "169",
@@ -163,7 +163,7 @@
           "filename": "0506-relative-ranks.py",
           "path": "0506-relative-ranks/0506-relative-ranks.py",
           "sha": "72c58ab98538f439d8b73c60a202f6feba8d6197",
-          "lastSyncedAt": "2026-12-11T13:08:08.014Z"
+          "lastSyncedAt": "2026-12-11T13:18:34.316Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-11T13:10:52.786Z",
+  "updatedAt": "2026-12-11T13:11:14.022Z",
   "problems": [
     {
       "frontendId": "258",
@@ -24,6 +24,26 @@
           "path": "0258-add-digits/0258-add-digits.py",
           "sha": "c20f9a1e7084ef4bf65b4f2515e9da7d27d31ec8",
           "lastSyncedAt": "2026-12-11T13:10:52.786Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1952",
+      "title": "Three Divisors",
+      "slug": "three-divisors",
+      "problemName": "1952-three-divisors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-divisors/",
+      "folderPath": "1952-three-divisors/",
+      "readmePath": "1952-three-divisors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1952-three-divisors.py",
+          "path": "1952-three-divisors/1952-three-divisors.py",
+          "sha": "d243dc6b97a21f284c5784ea43bbd6460aed9f88",
+          "lastSyncedAt": "2026-12-11T13:11:14.022Z"
         }
       ]
     },

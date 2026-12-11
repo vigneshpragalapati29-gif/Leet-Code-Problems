@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:45:49.713Z",
+  "updatedAt": "2026-12-11T13:50:44.577Z",
   "problems": [
     {
       "frontendId": "2",
@@ -284,6 +284,26 @@
           "path": "0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "3ee6ba87187177a7ac6de99b6e221e3690f00716",
           "lastSyncedAt": "2026-12-11T13:24:46.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "0168-excel-sheet-column-title/",
+      "readmePath": "0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0168-excel-sheet-column-title.py",
+          "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.py",
+          "sha": "04909a150cd4fb3f506d2ca018446cddb200faa1",
+          "lastSyncedAt": "2026-12-11T13:50:44.577Z"
         }
       ]
     },

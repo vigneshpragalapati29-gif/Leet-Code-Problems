@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:59:37.883Z",
+  "updatedAt": "2026-12-11T14:00:28.889Z",
   "problems": [
     {
       "frontendId": "1",
@@ -363,7 +363,7 @@
           "filename": "0149-max-points-on-a-line.java",
           "path": "0149-max-points-on-a-line/0149-max-points-on-a-line.java",
           "sha": "007bbec1695007fff3e3f04566bc0962023685b1",
-          "lastSyncedAt": "2026-12-11T13:24:53.967Z"
+          "lastSyncedAt": "2026-12-11T14:00:28.889Z"
         }
       ]
     },

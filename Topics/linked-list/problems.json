@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T14:03:18.595Z",
+  "updatedAt": "2026-12-11T14:03:32.272Z",
   "problems": [
     {
       "frontendId": "2",
@@ -183,7 +183,7 @@
           "filename": "0116-populating-next-right-pointers-in-each-node.py",
           "path": "0116-populating-next-right-pointers-in-each-node/0116-populating-next-right-pointers-in-each-node.py",
           "sha": "7311bd58f5b4d61a1d357ea7de798e5a8a42dfc8",
-          "lastSyncedAt": "2026-12-11T13:29:20.515Z"
+          "lastSyncedAt": "2026-12-11T14:03:32.272Z"
         }
       ]
     },

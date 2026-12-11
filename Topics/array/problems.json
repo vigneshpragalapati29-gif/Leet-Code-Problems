@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:41:34.930Z",
+  "updatedAt": "2026-12-11T13:41:51.416Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "0039-combination-sum/0039-combination-sum.py",
           "sha": "604f8286f7e49ea411e094bb67dc36e3ce8f5278",
           "lastSyncedAt": "2026-12-11T13:38:06.854Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "41",
+      "title": "First Missing Positive",
+      "slug": "first-missing-positive",
+      "problemName": "0041-first-missing-positive",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/first-missing-positive/",
+      "folderPath": "0041-first-missing-positive/",
+      "readmePath": "0041-first-missing-positive/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0041-first-missing-positive.py",
+          "path": "0041-first-missing-positive/0041-first-missing-positive.py",
+          "sha": "5cb4cf9d16d50c9e36c01cf0f8bc0f3ff2816a84",
+          "lastSyncedAt": "2026-12-11T13:41:51.416Z"
         }
       ]
     },

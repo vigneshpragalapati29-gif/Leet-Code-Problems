@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-11T13:38:06.854Z",
+  "updatedAt": "2026-12-11T13:41:11.848Z",
   "problems": [
     {
       "frontendId": "39",
@@ -84,6 +84,26 @@
           "path": "0051-n-queens/0051-n-queens.py",
           "sha": "12f53e09015bf7250a2bf776c8a071ba6cd5120b",
           "lastSyncedAt": "2026-12-11T13:33:08.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "52",
+      "title": "N-Queens II",
+      "slug": "n-queens-ii",
+      "problemName": "0052-n-queens-ii",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/n-queens-ii/",
+      "folderPath": "0052-n-queens-ii/",
+      "readmePath": "0052-n-queens-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0052-n-queens-ii.py",
+          "path": "0052-n-queens-ii/0052-n-queens-ii.py",
+          "sha": "3cef15d99448eb628bd6703e0caf5608a23d5b06",
+          "lastSyncedAt": "2026-12-11T13:41:11.848Z"
         }
       ]
     },

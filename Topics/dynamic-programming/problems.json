@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T13:36:34.810Z",
+  "updatedAt": "2026-12-11T13:37:21.118Z",
   "problems": [
     {
       "frontendId": "45",
@@ -24,6 +24,26 @@
           "path": "0045-jump-game-ii/0045-jump-game-ii.py",
           "sha": "465b8e1c8b9f15637e6eb30cbeee07beb21f6f73",
           "lastSyncedAt": "2026-12-11T13:34:24.836Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "91",
+      "title": "Decode Ways",
+      "slug": "decode-ways",
+      "problemName": "0091-decode-ways",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/decode-ways/",
+      "folderPath": "0091-decode-ways/",
+      "readmePath": "0091-decode-ways/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0091-decode-ways.py",
+          "path": "0091-decode-ways/0091-decode-ways.py",
+          "sha": "1af235256de90c631c616b525edc20fa1c347120",
+          "lastSyncedAt": "2026-12-11T13:37:21.118Z"
         }
       ]
     },

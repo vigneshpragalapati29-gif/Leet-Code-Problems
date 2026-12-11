@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-11T14:04:33.464Z",
+  "updatedAt": "2026-12-11T14:04:46.142Z",
   "problems": [
     {
       "frontendId": "94",
@@ -223,7 +223,7 @@
           "filename": "0108-convert-sorted-array-to-binary-search-tree.py",
           "path": "0108-convert-sorted-array-to-binary-search-tree/0108-convert-sorted-array-to-binary-search-tree.py",
           "sha": "0f9d9290af43c204af589d4e7fc71bc08dfdaeba",
-          "lastSyncedAt": "2026-12-11T13:31:16.869Z"
+          "lastSyncedAt": "2026-12-11T14:04:46.142Z"
         }
       ]
     },

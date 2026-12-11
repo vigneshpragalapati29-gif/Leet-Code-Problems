@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-11T13:58:30.596Z",
+  "updatedAt": "2026-12-11T14:01:03.154Z",
   "problems": [
     {
       "frontendId": "146",
@@ -23,7 +23,7 @@
           "filename": "0146-lru-cache.java",
           "path": "0146-lru-cache/0146-lru-cache.java",
           "sha": "375749c095ce98122935c6fdf85e102577563e93",
-          "lastSyncedAt": "2026-12-11T13:25:40.787Z"
+          "lastSyncedAt": "2026-12-11T14:01:03.154Z"
         }
       ]
     },

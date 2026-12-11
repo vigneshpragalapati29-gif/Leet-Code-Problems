@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T13:08:57.170Z",
+  "updatedAt": "2026-12-11T13:09:43.673Z",
   "problems": [
     {
       "frontendId": "231",
@@ -24,6 +24,26 @@
           "path": "0231-power-of-two/0231-power-of-two.py",
           "sha": "4192843475a9edd4984a7c8f916b495fafa3bcac",
           "lastSyncedAt": "2026-12-11T13:07:40.147Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "0287-find-the-duplicate-number/",
+      "readmePath": "0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0287-find-the-duplicate-number.py",
+          "path": "0287-find-the-duplicate-number/0287-find-the-duplicate-number.py",
+          "sha": "88c580f76ecb5ae18f7d5d9afc5605c0684982d5",
+          "lastSyncedAt": "2026-12-11T13:09:43.673Z"
         }
       ]
     },

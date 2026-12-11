@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:38:52.321Z",
+  "updatedAt": "2026-12-11T13:39:32.926Z",
   "problems": [
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "0027-remove-element/",
+      "readmePath": "0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0027-remove-element.py",
+          "path": "0027-remove-element/0027-remove-element.py",
+          "sha": "2823cce57f118b6735dbccf0f3da10a1358ba101",
+          "lastSyncedAt": "2026-12-11T13:39:32.926Z"
+        }
+      ]
+    },
     {
       "frontendId": "31",
       "title": "Next Permutation",

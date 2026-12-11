@@ -5,8 +5,28 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-11T13:32:43.370Z",
+  "updatedAt": "2026-12-11T13:32:56.116Z",
   "problems": [
+    {
+      "frontendId": "99",
+      "title": "Recover Binary Search Tree",
+      "slug": "recover-binary-search-tree",
+      "problemName": "0099-recover-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/recover-binary-search-tree/",
+      "folderPath": "0099-recover-binary-search-tree/",
+      "readmePath": "0099-recover-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0099-recover-binary-search-tree.py",
+          "path": "0099-recover-binary-search-tree/0099-recover-binary-search-tree.py",
+          "sha": "9f51fd964573fe2db582d5376fec44c13c5c17e9",
+          "lastSyncedAt": "2026-12-11T13:32:56.116Z"
+        }
+      ]
+    },
     {
       "frontendId": "100",
       "title": "Same Tree",

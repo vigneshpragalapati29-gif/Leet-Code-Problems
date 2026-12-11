@@ -5,8 +5,28 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:24:53.967Z",
+  "updatedAt": "2026-12-11T13:25:40.787Z",
   "problems": [
+    {
+      "frontendId": "146",
+      "title": "LRU Cache",
+      "slug": "lru-cache",
+      "problemName": "0146-lru-cache",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lru-cache/",
+      "folderPath": "0146-lru-cache/",
+      "readmePath": "0146-lru-cache/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0146-lru-cache.java",
+          "path": "0146-lru-cache/0146-lru-cache.java",
+          "sha": "375749c095ce98122935c6fdf85e102577563e93",
+          "lastSyncedAt": "2026-12-11T13:25:40.787Z"
+        }
+      ]
+    },
     {
       "frontendId": "149",
       "title": "Max Points on a Line",

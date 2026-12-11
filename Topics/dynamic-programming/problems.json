@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T13:16:00.588Z",
+  "updatedAt": "2026-12-11T13:19:14.675Z",
   "problems": [
     {
       "frontendId": "121",
@@ -23,7 +23,7 @@
           "filename": "0121-best-time-to-buy-and-sell-stock.py",
           "path": "0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.py",
           "sha": "fdf5af89a3856d3e73c60cb108987cc21c255279",
-          "lastSyncedAt": "2026-12-11T13:08:44.954Z"
+          "lastSyncedAt": "2026-12-11T13:19:14.675Z"
         }
       ]
     },

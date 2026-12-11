@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-11T13:13:53.749Z",
+  "updatedAt": "2026-12-11T13:14:05.634Z",
   "problems": [
     {
       "frontendId": "231",
@@ -24,6 +24,26 @@
           "path": "0231-power-of-two/0231-power-of-two.py",
           "sha": "4192843475a9edd4984a7c8f916b495fafa3bcac",
           "lastSyncedAt": "2026-12-11T13:07:40.147Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "0234-palindrome-linked-list/",
+      "readmePath": "0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0234-palindrome-linked-list.cpp",
+          "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
+          "sha": "539fd04daec7fec6e1e54814ae9bfe9fbcb1b05b",
+          "lastSyncedAt": "2026-12-11T13:14:05.634Z"
         }
       ]
     },

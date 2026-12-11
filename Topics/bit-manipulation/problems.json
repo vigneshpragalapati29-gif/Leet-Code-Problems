@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-11T13:24:06.616Z",
+  "updatedAt": "2026-12-11T13:28:11.881Z",
   "problems": [
+    {
+      "frontendId": "137",
+      "title": "Single Number II",
+      "slug": "single-number-ii",
+      "problemName": "0137-single-number-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number-ii/",
+      "folderPath": "0137-single-number-ii/",
+      "readmePath": "0137-single-number-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0137-single-number-ii.java",
+          "path": "0137-single-number-ii/0137-single-number-ii.java",
+          "sha": "9d087a70ac09020d31de87de24bf5a047f7ee445",
+          "lastSyncedAt": "2026-12-11T13:28:11.881Z"
+        }
+      ]
+    },
     {
       "frontendId": "187",
       "title": "Repeated DNA Sequences",

@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T13:55:24.360Z",
+  "updatedAt": "2026-12-11T13:55:56.541Z",
   "problems": [
     {
       "frontendId": "15",
@@ -323,7 +323,7 @@
           "filename": "0442-find-all-duplicates-in-an-array.py",
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.py",
           "sha": "401604633bebe605a8b934c5b1acdfe444df1eae",
-          "lastSyncedAt": "2026-12-11T13:20:38.814Z"
+          "lastSyncedAt": "2026-12-11T13:55:56.541Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:33:32.362Z",
+  "updatedAt": "2026-12-11T13:34:45.732Z",
   "problems": [
     {
       "frontendId": "49",
@@ -184,6 +184,26 @@
           "path": "0273-integer-to-english-words/0273-integer-to-english-words.cpp",
           "sha": "a086a02882940dc2bd52e0cbcecad97769f8100e",
           "lastSyncedAt": "2026-12-11T13:23:19.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "290",
+      "title": "Word Pattern",
+      "slug": "word-pattern",
+      "problemName": "0290-word-pattern",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/word-pattern/",
+      "folderPath": "0290-word-pattern/",
+      "readmePath": "0290-word-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0290-word-pattern.py",
+          "path": "0290-word-pattern/0290-word-pattern.py",
+          "sha": "9e8bc65c351e3ae0c7a9e5bb800bcf9297e26bff",
+          "lastSyncedAt": "2026-12-11T13:34:45.732Z"
         }
       ]
     },

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "geometry",
+    "name": "Geometry",
+    "tagId": "38"
+  },
+  "updatedAt": "2026-12-11T13:16:20.590Z",
+  "problems": [
+    {
+      "frontendId": "149",
+      "title": "Max Points on a Line",
+      "slug": "max-points-on-a-line",
+      "problemName": "0149-max-points-on-a-line",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/max-points-on-a-line/",
+      "folderPath": "0149-max-points-on-a-line/",
+      "readmePath": "0149-max-points-on-a-line/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0149-max-points-on-a-line.java",
+          "path": "0149-max-points-on-a-line/0149-max-points-on-a-line.java",
+          "sha": "007bbec1695007fff3e3f04566bc0962023685b1",
+          "lastSyncedAt": "2026-12-11T13:16:20.590Z"
+        }
+      ]
+    }
+  ]
+}

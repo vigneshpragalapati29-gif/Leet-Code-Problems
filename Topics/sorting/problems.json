@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T14:00:45.005Z",
+  "updatedAt": "2026-12-11T14:00:58.387Z",
   "problems": [
     {
       "frontendId": "15",
@@ -143,7 +143,7 @@
           "filename": "0147-insertion-sort-list.java",
           "path": "0147-insertion-sort-list/0147-insertion-sort-list.java",
           "sha": "dc9014037f6e60c1eae0476149cde2d957ea56db",
-          "lastSyncedAt": "2026-12-11T13:25:32.566Z"
+          "lastSyncedAt": "2026-12-11T14:00:58.387Z"
         }
       ]
     },

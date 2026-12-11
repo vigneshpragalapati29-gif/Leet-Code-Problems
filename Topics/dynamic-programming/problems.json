@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T13:28:30.333Z",
+  "updatedAt": "2026-12-11T13:28:42.116Z",
   "problems": [
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0120-triangle.py",
+          "path": "0120-triangle/0120-triangle.py",
+          "sha": "45a12fccb75230eae6235d30e2bc2828bc634c0d",
+          "lastSyncedAt": "2026-12-11T13:28:42.116Z"
+        }
+      ]
+    },
     {
       "frontendId": "121",
       "title": "Best Time to Buy and Sell Stock",

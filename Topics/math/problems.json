@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:10:48.846Z",
+  "updatedAt": "2026-12-11T13:10:52.786Z",
   "problems": [
     {
       "frontendId": "66",
@@ -64,6 +64,26 @@
           "path": "0231-power-of-two/0231-power-of-two.py",
           "sha": "4192843475a9edd4984a7c8f916b495fafa3bcac",
           "lastSyncedAt": "2026-12-11T13:07:40.147Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0258-add-digits.py",
+          "path": "0258-add-digits/0258-add-digits.py",
+          "sha": "c20f9a1e7084ef4bf65b4f2515e9da7d27d31ec8",
+          "lastSyncedAt": "2026-12-11T13:10:52.786Z"
         }
       ]
     },

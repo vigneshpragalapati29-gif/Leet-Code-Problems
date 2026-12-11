@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:34:03.952Z",
+  "updatedAt": "2026-12-11T13:34:15.331Z",
   "problems": [
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "0046-permutations/",
+      "readmePath": "0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0046-permutations.py",
+          "path": "0046-permutations/0046-permutations.py",
+          "sha": "21612a307ef79b80d4a3a25d93350644772c9f83",
+          "lastSyncedAt": "2026-12-11T13:34:15.331Z"
+        }
+      ]
+    },
     {
       "frontendId": "47",
       "title": "Permutations II",

@@ -5,8 +5,28 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T13:28:02.144Z",
+  "updatedAt": "2026-12-11T13:29:00.866Z",
   "problems": [
+    {
+      "frontendId": "117",
+      "title": "Populating Next Right Pointers in Each Node II",
+      "slug": "populating-next-right-pointers-in-each-node-ii",
+      "problemName": "0117-populating-next-right-pointers-in-each-node-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/",
+      "folderPath": "0117-populating-next-right-pointers-in-each-node-ii/",
+      "readmePath": "0117-populating-next-right-pointers-in-each-node-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0117-populating-next-right-pointers-in-each-node-ii.py",
+          "path": "0117-populating-next-right-pointers-in-each-node-ii/0117-populating-next-right-pointers-in-each-node-ii.py",
+          "sha": "e9eaf5431bfde71f0416af858dc5bf2e29aa93b6",
+          "lastSyncedAt": "2026-12-11T13:29:00.866Z"
+        }
+      ]
+    },
     {
       "frontendId": "138",
       "title": "Copy List with Random Pointer",

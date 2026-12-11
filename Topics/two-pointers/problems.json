@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T13:14:05.634Z",
+  "updatedAt": "2026-12-11T13:14:48.700Z",
   "problems": [
     {
       "frontendId": "151",
@@ -24,6 +24,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py",
           "sha": "5082db6c0034bbdf592fd3fc6d42f7e6831dd862",
           "lastSyncedAt": "2026-12-11T13:06:00.838Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "0189-rotate-array/0189-rotate-array.java",
+          "sha": "3a939f038d48e6f7404114d5601a13103ff4979e",
+          "lastSyncedAt": "2026-12-11T13:14:48.700Z"
         }
       ]
     },

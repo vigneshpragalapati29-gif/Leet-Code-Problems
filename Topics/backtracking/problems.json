@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-11T13:37:05.900Z",
+  "updatedAt": "2026-12-11T13:37:31.200Z",
   "problems": [
     {
       "frontendId": "46",
@@ -64,6 +64,26 @@
           "path": "0051-n-queens/0051-n-queens.py",
           "sha": "12f53e09015bf7250a2bf776c8a071ba6cd5120b",
           "lastSyncedAt": "2026-12-11T13:33:08.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "90",
+      "title": "Subsets II",
+      "slug": "subsets-ii",
+      "problemName": "0090-subsets-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+      "folderPath": "0090-subsets-ii/",
+      "readmePath": "0090-subsets-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0090-subsets-ii.py",
+          "path": "0090-subsets-ii/0090-subsets-ii.py",
+          "sha": "4917680667b458c4cf5fd746073aa719ee8d4f8c",
+          "lastSyncedAt": "2026-12-11T13:37:31.200Z"
         }
       ]
     },

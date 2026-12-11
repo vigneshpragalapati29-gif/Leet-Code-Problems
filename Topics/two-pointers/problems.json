@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T13:39:42.486Z",
+  "updatedAt": "2026-12-11T13:41:34.930Z",
   "problems": [
     {
       "frontendId": "26",
@@ -84,6 +84,26 @@
           "path": "0031-next-permutation/0031-next-permutation.py",
           "sha": "b5cbff832715aaa891deeda1db597d8bf45b3b7b",
           "lastSyncedAt": "2026-12-11T13:38:52.321Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "0042-trapping-rain-water/",
+      "readmePath": "0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0042-trapping-rain-water.py",
+          "path": "0042-trapping-rain-water/0042-trapping-rain-water.py",
+          "sha": "5b06022602c18c01afce096a34a489c33793bbae",
+          "lastSyncedAt": "2026-12-11T13:41:34.930Z"
         }
       ]
     },

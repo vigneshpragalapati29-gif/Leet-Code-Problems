@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T13:37:21.118Z",
+  "updatedAt": "2026-12-11T13:39:51.660Z",
   "problems": [
     {
       "frontendId": "45",
@@ -24,6 +24,26 @@
           "path": "0045-jump-game-ii/0045-jump-game-ii.py",
           "sha": "465b8e1c8b9f15637e6eb30cbeee07beb21f6f73",
           "lastSyncedAt": "2026-12-11T13:34:24.836Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "87",
+      "title": "Scramble String",
+      "slug": "scramble-string",
+      "problemName": "0087-scramble-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/scramble-string/",
+      "folderPath": "0087-scramble-string/",
+      "readmePath": "0087-scramble-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0087-scramble-string.py",
+          "path": "0087-scramble-string/0087-scramble-string.py",
+          "sha": "68a9144d34772cf1c4ac4cf8364f46facfa31a29",
+          "lastSyncedAt": "2026-12-11T13:39:51.660Z"
         }
       ]
     },

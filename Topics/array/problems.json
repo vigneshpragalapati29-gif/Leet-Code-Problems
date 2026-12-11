@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:39:42.486Z",
+  "updatedAt": "2026-12-11T13:40:00.429Z",
   "problems": [
     {
       "frontendId": "26",
@@ -304,6 +304,26 @@
           "path": "0074-search-a-2d-matrix/0074-search-a-2d-matrix.py",
           "sha": "afdd8370d78a09b472f8ef5963e8fdf1594e9288",
           "lastSyncedAt": "2026-12-11T13:17:11.349Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "85",
+      "title": "Maximal Rectangle",
+      "slug": "maximal-rectangle",
+      "problemName": "0085-maximal-rectangle",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximal-rectangle/",
+      "folderPath": "0085-maximal-rectangle/",
+      "readmePath": "0085-maximal-rectangle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0085-maximal-rectangle.py",
+          "path": "0085-maximal-rectangle/0085-maximal-rectangle.py",
+          "sha": "3fcd51730c9e561ace1cdbc83f5bc40fd56ad747",
+          "lastSyncedAt": "2026-12-11T13:40:00.429Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:59:59.379Z",
+  "updatedAt": "2026-12-11T14:00:05.817Z",
   "problems": [
     {
       "frontendId": "1",
@@ -883,7 +883,7 @@
           "filename": "0153-find-minimum-in-rotated-sorted-array.java",
           "path": "0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
           "sha": "adc5548db6be280b762af6a02841f022077127c1",
-          "lastSyncedAt": "2026-12-11T13:24:35.035Z"
+          "lastSyncedAt": "2026-12-11T14:00:05.817Z"
         }
       ]
     },

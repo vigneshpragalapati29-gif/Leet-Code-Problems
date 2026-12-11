@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:10:08.195Z",
+  "updatedAt": "2026-12-11T13:10:16.509Z",
   "problems": [
     {
       "frontendId": "169",
@@ -164,6 +164,26 @@
           "path": "0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.py",
           "sha": "401604633bebe605a8b934c5b1acdfe444df1eae",
           "lastSyncedAt": "2026-12-11T13:10:08.195Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "problemName": "0645-set-mismatch",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/set-mismatch/",
+      "folderPath": "0645-set-mismatch/",
+      "readmePath": "0645-set-mismatch/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0645-set-mismatch.py",
+          "path": "0645-set-mismatch/0645-set-mismatch.py",
+          "sha": "5ac149cc68204826a5f43b444b0ec302f7ff9edc",
+          "lastSyncedAt": "2026-12-11T13:10:16.509Z"
         }
       ]
     },

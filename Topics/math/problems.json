@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:56:28.063Z",
+  "updatedAt": "2026-12-11T13:56:30.420Z",
   "problems": [
     {
       "frontendId": "2",
@@ -563,7 +563,7 @@
           "filename": "0507-perfect-number.py",
           "path": "0507-perfect-number/0507-perfect-number.py",
           "sha": "36211d582563d9d32558430491a70799f356434e",
-          "lastSyncedAt": "2026-12-11T13:21:14.688Z"
+          "lastSyncedAt": "2026-12-11T13:56:30.420Z"
         }
       ]
     },

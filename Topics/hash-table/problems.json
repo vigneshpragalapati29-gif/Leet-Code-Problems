@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:40:33.776Z",
+  "updatedAt": "2026-12-11T13:41:51.416Z",
   "problems": [
     {
       "frontendId": "36",
@@ -24,6 +24,26 @@
           "path": "0036-valid-sudoku/0036-valid-sudoku.py",
           "sha": "f7f6234c1c1b661bfc0f480d4f8c0c156048848f",
           "lastSyncedAt": "2026-12-11T13:38:21.492Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "41",
+      "title": "First Missing Positive",
+      "slug": "first-missing-positive",
+      "problemName": "0041-first-missing-positive",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/first-missing-positive/",
+      "folderPath": "0041-first-missing-positive/",
+      "readmePath": "0041-first-missing-positive/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0041-first-missing-positive.py",
+          "path": "0041-first-missing-positive/0041-first-missing-positive.py",
+          "sha": "5cb4cf9d16d50c9e36c01cf0f8bc0f3ff2816a84",
+          "lastSyncedAt": "2026-12-11T13:41:51.416Z"
         }
       ]
     },

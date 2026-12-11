@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:12:48.770Z",
+  "updatedAt": "2026-12-11T13:13:53.749Z",
   "problems": [
     {
       "frontendId": "9",
@@ -124,6 +124,26 @@
           "path": "0263-ugly-number/0263-ugly-number.py",
           "sha": "f390f4b5ee6d1d17867adb4c5174a10a798e9469",
           "lastSyncedAt": "2026-12-11T13:10:44.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "273",
+      "title": "Integer to English Words",
+      "slug": "integer-to-english-words",
+      "problemName": "0273-integer-to-english-words",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-to-english-words/",
+      "folderPath": "0273-integer-to-english-words/",
+      "readmePath": "0273-integer-to-english-words/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0273-integer-to-english-words.cpp",
+          "path": "0273-integer-to-english-words/0273-integer-to-english-words.cpp",
+          "sha": "a086a02882940dc2bd52e0cbcecad97769f8100e",
+          "lastSyncedAt": "2026-12-11T13:13:53.749Z"
         }
       ]
     },

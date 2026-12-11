@@ -5,7 +5,7 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-12-11T13:18:18.406Z",
+  "updatedAt": "2026-12-11T13:19:41.677Z",
   "problems": [
     {
       "frontendId": "561",
@@ -23,7 +23,7 @@
           "filename": "0561-array-partition.py",
           "path": "0561-array-partition/0561-array-partition.py",
           "sha": "98394f444c6f7ee2f01a46dfcc0917f18071b354",
-          "lastSyncedAt": "2026-12-11T13:09:11.226Z"
+          "lastSyncedAt": "2026-12-11T13:19:41.677Z"
         }
       ]
     },

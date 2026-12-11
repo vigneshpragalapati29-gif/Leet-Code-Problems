@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T13:12:37.040Z",
+  "updatedAt": "2026-12-11T13:12:43.223Z",
   "problems": [
     {
       "frontendId": "9",
@@ -244,6 +244,26 @@
           "path": "0628-maximum-product-of-three-numbers/0628-maximum-product-of-three-numbers.py",
           "sha": "69bab869e6b46e299d057d21e6b7a4268b0373df",
           "lastSyncedAt": "2026-12-11T13:09:21.120Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "728",
+      "title": "Self Dividing Numbers",
+      "slug": "self-dividing-numbers",
+      "problemName": "0728-self-dividing-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/self-dividing-numbers/",
+      "folderPath": "0728-self-dividing-numbers/",
+      "readmePath": "0728-self-dividing-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0728-self-dividing-numbers.py",
+          "path": "0728-self-dividing-numbers/0728-self-dividing-numbers.py",
+          "sha": "ce9b0781286846ff000021c4fab5aa1e2f49794c",
+          "lastSyncedAt": "2026-12-11T13:12:43.223Z"
         }
       ]
     },

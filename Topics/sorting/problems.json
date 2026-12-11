@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T13:12:23.977Z",
+  "updatedAt": "2026-12-11T13:13:33.566Z",
   "problems": [
     {
       "frontendId": "169",
@@ -64,6 +64,26 @@
           "path": "0242-valid-anagram/0242-valid-anagram.py",
           "sha": "e4298f3e05c4e4ac897fb7dbcda4f0e3fd5dd18a",
           "lastSyncedAt": "2026-12-11T13:08:39.312Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "295",
+      "title": "Find Median from Data Stream",
+      "slug": "find-median-from-data-stream",
+      "problemName": "0295-find-median-from-data-stream",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-median-from-data-stream/",
+      "folderPath": "0295-find-median-from-data-stream/",
+      "readmePath": "0295-find-median-from-data-stream/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0295-find-median-from-data-stream.cpp",
+          "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.cpp",
+          "sha": "d79fa1bc6de01f9a0c9fe133748d42a4bccfee6b",
+          "lastSyncedAt": "2026-12-11T13:13:33.566Z"
         }
       ]
     },

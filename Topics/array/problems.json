@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:11:39.852Z",
+  "updatedAt": "2026-12-11T13:11:56.983Z",
   "problems": [
     {
       "frontendId": "66",
@@ -424,6 +424,26 @@
           "path": "1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.py",
           "sha": "34677af628160221344a723d4bc624fe84c4b5e8",
           "lastSyncedAt": "2026-12-11T13:04:07.785Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1389",
+      "title": "Create Target Array in the Given Order",
+      "slug": "create-target-array-in-the-given-order",
+      "problemName": "1389-create-target-array-in-the-given-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/create-target-array-in-the-given-order/",
+      "folderPath": "1389-create-target-array-in-the-given-order/",
+      "readmePath": "1389-create-target-array-in-the-given-order/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1389-create-target-array-in-the-given-order.py",
+          "path": "1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.py",
+          "sha": "013f4961d85286ec293d4e8eb816f2c2b4700291",
+          "lastSyncedAt": "2026-12-11T13:11:56.983Z"
         }
       ]
     },

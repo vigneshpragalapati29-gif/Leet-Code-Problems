@@ -5,7 +5,7 @@
     "name": "Trie",
     "tagId": "27"
   },
-  "updatedAt": "2026-12-11T14:02:06.985Z",
+  "updatedAt": "2026-12-11T14:02:26.566Z",
   "problems": [
     {
       "frontendId": "14",
@@ -43,7 +43,7 @@
           "filename": "0139-word-break.java",
           "path": "0139-word-break/0139-word-break.java",
           "sha": "99689e80baefde5a410a8d2f5e0f28362baf3dd2",
-          "lastSyncedAt": "2026-12-11T13:27:40.955Z"
+          "lastSyncedAt": "2026-12-11T14:02:26.566Z"
         }
       ]
     },

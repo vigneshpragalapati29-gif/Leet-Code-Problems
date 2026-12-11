@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:13:17.779Z",
+  "updatedAt": "2026-12-11T13:13:27.680Z",
   "problems": [
     {
       "frontendId": "58",
@@ -324,6 +324,26 @@
           "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.py",
           "sha": "8c80c7f7ba21c4c25443e547921e27ecab6ceea0",
           "lastSyncedAt": "2026-12-11T13:12:54.613Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3110",
+      "title": "Score of a String",
+      "slug": "score-of-a-string",
+      "problemName": "3110-score-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/score-of-a-string/",
+      "folderPath": "3110-score-of-a-string/",
+      "readmePath": "3110-score-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3110-score-of-a-string.py",
+          "path": "3110-score-of-a-string/3110-score-of-a-string.py",
+          "sha": "6b64135139b08c29ae97db2257b2655ef1c07906",
+          "lastSyncedAt": "2026-12-11T13:13:27.680Z"
         }
       ]
     }

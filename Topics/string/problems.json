@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:27:40.955Z",
+  "updatedAt": "2026-12-11T13:29:35.840Z",
   "problems": [
     {
       "frontendId": "58",
@@ -24,6 +24,26 @@
           "path": "0058-length-of-last-word/0058-length-of-last-word.py",
           "sha": "b8e122b4e62e9192bd5ce6436cb638f19f90182f",
           "lastSyncedAt": "2026-12-11T13:16:49.065Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "115",
+      "title": "Distinct Subsequences",
+      "slug": "distinct-subsequences",
+      "problemName": "0115-distinct-subsequences",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/distinct-subsequences/",
+      "folderPath": "0115-distinct-subsequences/",
+      "readmePath": "0115-distinct-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0115-distinct-subsequences.py",
+          "path": "0115-distinct-subsequences/0115-distinct-subsequences.py",
+          "sha": "cc954d5aa4791758575b8c02ac3f2e24efa774e2",
+          "lastSyncedAt": "2026-12-11T13:29:35.840Z"
         }
       ]
     },

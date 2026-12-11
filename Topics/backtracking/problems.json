@@ -5,7 +5,7 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-11T14:02:06.985Z",
+  "updatedAt": "2026-12-11T14:04:00.639Z",
   "problems": [
     {
       "frontendId": "17",
@@ -243,7 +243,7 @@
           "filename": "0113-path-sum-ii.py",
           "path": "0113-path-sum-ii/0113-path-sum-ii.py",
           "sha": "348c661507ccb3055d12cbdf39adab63579fb8e7",
-          "lastSyncedAt": "2026-12-11T13:30:05.334Z"
+          "lastSyncedAt": "2026-12-11T14:04:00.639Z"
         }
       ]
     },

@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:40:19.264Z",
+  "updatedAt": "2026-12-11T13:40:46.127Z",
   "problems": [
     {
       "frontendId": "26",
@@ -284,6 +284,26 @@
           "path": "0066-plus-one/0066-plus-one.py",
           "sha": "e4173492a19e8ea12ccd35ee9aeb2a9235a3bb38",
           "lastSyncedAt": "2026-12-11T13:21:07.277Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "68",
+      "title": "Text Justification",
+      "slug": "text-justification",
+      "problemName": "0068-text-justification",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/text-justification/",
+      "folderPath": "0068-text-justification/",
+      "readmePath": "0068-text-justification/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0068-text-justification.py",
+          "path": "0068-text-justification/0068-text-justification.py",
+          "sha": "62b4c9911125a2dc85f0f865fd3d7d1459f486ad",
+          "lastSyncedAt": "2026-12-11T13:40:46.127Z"
         }
       ]
     },

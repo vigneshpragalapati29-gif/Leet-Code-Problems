@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:11:31.894Z",
+  "updatedAt": "2026-12-11T13:11:39.852Z",
   "problems": [
     {
       "frontendId": "66",
@@ -484,6 +484,26 @@
           "path": "1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
           "sha": "49bc68ce0b20af57fddfad139d3473a880661657",
           "lastSyncedAt": "2026-12-11T13:08:16.197Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1732",
+      "title": "Find the Highest Altitude",
+      "slug": "find-the-highest-altitude",
+      "problemName": "1732-find-the-highest-altitude",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-highest-altitude/",
+      "folderPath": "1732-find-the-highest-altitude/",
+      "readmePath": "1732-find-the-highest-altitude/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1732-find-the-highest-altitude.py",
+          "path": "1732-find-the-highest-altitude/1732-find-the-highest-altitude.py",
+          "sha": "6b2105b4b573657f5dde630da13f383ce229798f",
+          "lastSyncedAt": "2026-12-11T13:11:39.852Z"
         }
       ]
     },

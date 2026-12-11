@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-11T13:14:05.634Z",
+  "updatedAt": "2026-12-11T13:14:20.668Z",
   "problems": [
     {
       "frontendId": "231",
@@ -24,6 +24,26 @@
           "path": "0231-power-of-two/0231-power-of-two.py",
           "sha": "4192843475a9edd4984a7c8f916b495fafa3bcac",
           "lastSyncedAt": "2026-12-11T13:07:40.147Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "233",
+      "title": "Number of Digit One",
+      "slug": "number-of-digit-one",
+      "problemName": "0233-number-of-digit-one",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-digit-one/",
+      "folderPath": "0233-number-of-digit-one/",
+      "readmePath": "0233-number-of-digit-one/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0233-number-of-digit-one.cpp",
+          "path": "0233-number-of-digit-one/0233-number-of-digit-one.cpp",
+          "sha": "7a44e9d753f7e8277e903e76e154292bd34672e6",
+          "lastSyncedAt": "2026-12-11T13:14:20.668Z"
         }
       ]
     },

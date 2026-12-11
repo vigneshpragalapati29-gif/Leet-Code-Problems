@@ -5,7 +5,7 @@
     "name": "Data Stream",
     "tagId": "61063"
   },
-  "updatedAt": "2026-12-11T13:23:07.129Z",
+  "updatedAt": "2026-12-11T13:58:30.596Z",
   "problems": [
     {
       "frontendId": "295",
@@ -23,7 +23,7 @@
           "filename": "0295-find-median-from-data-stream.cpp",
           "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.cpp",
           "sha": "d79fa1bc6de01f9a0c9fe133748d42a4bccfee6b",
-          "lastSyncedAt": "2026-12-11T13:23:07.129Z"
+          "lastSyncedAt": "2026-12-11T13:58:30.596Z"
         }
       ]
     }

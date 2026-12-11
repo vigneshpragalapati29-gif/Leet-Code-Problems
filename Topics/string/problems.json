@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T13:45:37.796Z",
+  "updatedAt": "2026-12-11T13:50:44.577Z",
   "problems": [
     {
       "frontendId": "3",
@@ -544,6 +544,26 @@
           "path": "0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py",
           "sha": "5082db6c0034bbdf592fd3fc6d42f7e6831dd862",
           "lastSyncedAt": "2026-12-11T13:16:51.483Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "0168-excel-sheet-column-title/",
+      "readmePath": "0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0168-excel-sheet-column-title.py",
+          "path": "0168-excel-sheet-column-title/0168-excel-sheet-column-title.py",
+          "sha": "04909a150cd4fb3f506d2ca018446cddb200faa1",
+          "lastSyncedAt": "2026-12-11T13:50:44.577Z"
         }
       ]
     },

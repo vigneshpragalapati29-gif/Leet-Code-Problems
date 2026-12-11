@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T13:36:18.729Z",
+  "updatedAt": "2026-12-11T13:36:34.810Z",
   "problems": [
     {
       "frontendId": "45",
@@ -24,6 +24,26 @@
           "path": "0045-jump-game-ii/0045-jump-game-ii.py",
           "sha": "465b8e1c8b9f15637e6eb30cbeee07beb21f6f73",
           "lastSyncedAt": "2026-12-11T13:34:24.836Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "95",
+      "title": "Unique Binary Search Trees II",
+      "slug": "unique-binary-search-trees-ii",
+      "problemName": "0095-unique-binary-search-trees-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+      "folderPath": "0095-unique-binary-search-trees-ii/",
+      "readmePath": "0095-unique-binary-search-trees-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0095-unique-binary-search-trees-ii.py",
+          "path": "0095-unique-binary-search-trees-ii/0095-unique-binary-search-trees-ii.py",
+          "sha": "d420fb6f526b44c7668a593524cacaf41164bf17",
+          "lastSyncedAt": "2026-12-11T13:36:34.810Z"
         }
       ]
     },

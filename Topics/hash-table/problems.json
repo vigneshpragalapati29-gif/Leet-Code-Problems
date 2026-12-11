@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T13:12:03.635Z",
+  "updatedAt": "2026-12-11T13:13:03.735Z",
   "problems": [
     {
       "frontendId": "169",
@@ -184,6 +184,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.py",
           "sha": "5ac149cc68204826a5f43b444b0ec302f7ff9edc",
           "lastSyncedAt": "2026-12-11T13:10:16.509Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "771",
+      "title": "Jewels and Stones",
+      "slug": "jewels-and-stones",
+      "problemName": "0771-jewels-and-stones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/jewels-and-stones/",
+      "folderPath": "0771-jewels-and-stones/",
+      "readmePath": "0771-jewels-and-stones/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0771-jewels-and-stones.py",
+          "path": "0771-jewels-and-stones/0771-jewels-and-stones.py",
+          "sha": "3e7b54b8c91ddba7ad593cab6db78069ac633aa3",
+          "lastSyncedAt": "2026-12-11T13:13:03.735Z"
         }
       ]
     },

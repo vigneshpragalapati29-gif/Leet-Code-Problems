@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T13:12:23.977Z",
+  "updatedAt": "2026-12-11T13:12:54.613Z",
   "problems": [
     {
       "frontendId": "66",
@@ -604,6 +604,26 @@
           "path": "1929-concatenation-of-array/1929-concatenation-of-array.py",
           "sha": "7a5a93f9296e294957d1705c1330b03cb9c67649",
           "lastSyncedAt": "2026-12-11T13:12:15.828Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2114",
+      "title": "Maximum Number of Words Found in Sentences",
+      "slug": "maximum-number-of-words-found-in-sentences",
+      "problemName": "2114-maximum-number-of-words-found-in-sentences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/",
+      "folderPath": "2114-maximum-number-of-words-found-in-sentences/",
+      "readmePath": "2114-maximum-number-of-words-found-in-sentences/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2114-maximum-number-of-words-found-in-sentences.py",
+          "path": "2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.py",
+          "sha": "8c80c7f7ba21c4c25443e547921e27ecab6ceea0",
+          "lastSyncedAt": "2026-12-11T13:12:54.613Z"
         }
       ]
     },

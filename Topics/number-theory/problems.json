@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-10T10:58:11.182Z",
+  "updatedAt": "2026-12-11T13:07:45.800Z",
   "problems": [
     {
       "frontendId": "2413",
@@ -23,7 +23,7 @@
           "filename": "2413-smallest-even-multiple.py",
           "path": "2413-smallest-even-multiple/2413-smallest-even-multiple.py",
           "sha": "4d830c2de9641cf10127a2791c43cf88c40c6e58",
-          "lastSyncedAt": "2026-12-10T10:58:11.182Z"
+          "lastSyncedAt": "2026-12-11T13:07:45.800Z"
         }
       ]
     }

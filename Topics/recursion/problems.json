@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-11T13:33:22.660Z",
+  "updatedAt": "2026-12-11T13:35:50.107Z",
   "problems": [
     {
       "frontendId": "50",
@@ -44,6 +44,26 @@
           "path": "0143-reorder-list/0143-reorder-list.java",
           "sha": "705d6680bf0640b9e98c990ddd901a9152d5a449",
           "lastSyncedAt": "2026-12-11T13:26:32.999Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "problemName": "0206-reverse-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+      "folderPath": "0206-reverse-linked-list/",
+      "readmePath": "0206-reverse-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0206-reverse-linked-list.py",
+          "path": "0206-reverse-linked-list/0206-reverse-linked-list.py",
+          "sha": "f8dac61dd8a29da9b664bfc0fd4fbaf6eec9ac98",
+          "lastSyncedAt": "2026-12-11T13:35:50.107Z"
         }
       ]
     },

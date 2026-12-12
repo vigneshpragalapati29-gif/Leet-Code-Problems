@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T14:00:28.889Z",
+  "updatedAt": "2026-12-12T16:16:06.703Z",
   "problems": [
     {
       "frontendId": "2",
@@ -544,6 +544,26 @@
           "path": "0412-fizz-buzz/0412-fizz-buzz.py",
           "sha": "e605e74c132e63c74c7a9647d0171c2350f157d0",
           "lastSyncedAt": "2026-12-11T13:54:36.298Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "504",
+      "title": "Base 7",
+      "slug": "base-7",
+      "problemName": "0504-base-7",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/base-7/",
+      "folderPath": "0504-base-7/",
+      "readmePath": "0504-base-7/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0504-base-7.py",
+          "path": "0504-base-7/0504-base-7.py",
+          "sha": "0a0f5217bba4ed390d6516ea939c61dca821618e",
+          "lastSyncedAt": "2026-12-12T16:16:06.703Z"
         }
       ]
     },

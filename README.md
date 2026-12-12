@@ -108,3 +108,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Two Pointers](Topics/two-pointers/) | 28 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
+## Hash Table
+|  |
+| ------- |
+| [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
+## Sorting
+|  |
+| ------- |
+| [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
+<!---LeetCode Topics End-->

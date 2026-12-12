@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T14:03:42.293Z",
+  "updatedAt": "2026-12-12T16:15:47.875Z",
   "problems": [
     {
       "frontendId": "3",
@@ -484,6 +484,26 @@
           "path": "0115-distinct-subsequences/0115-distinct-subsequences.py",
           "sha": "cc954d5aa4791758575b8c02ac3f2e24efa774e2",
           "lastSyncedAt": "2026-12-11T14:03:42.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "problemName": "0125-valid-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "0125-valid-palindrome/",
+      "readmePath": "0125-valid-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0125-valid-palindrome.py",
+          "path": "0125-valid-palindrome/0125-valid-palindrome.py",
+          "sha": "212c46ea31feee87f9fc8851b628aead61c6dbb9",
+          "lastSyncedAt": "2026-12-12T16:15:47.875Z"
         }
       ]
     },

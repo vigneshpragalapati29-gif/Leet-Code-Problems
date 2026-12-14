@@ -5,17 +5,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 187 | 97 | 65 | 25 |
+| 189 | 99 | 65 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 8 days | 27 |
+| 0 days | 8 days | 28 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-23 | 4 |
 | 2026-09-24 | 6 |
 | 2026-09-25 | 8 |
 | 2026-09-27 | 2 |
@@ -29,14 +28,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-10-06 | 2 |
 | 2026-10-07 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-11 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 44% |
-| String | 46 | 25% |
-| Math | 42 | 22% |
+| Array | 82 | 43% |
+| String | 48 | 25% |
+| Math | 44 | 23% |
 | Hash Table | 38 | 20% |
 | Two Pointers | 28 | 15% |
 | Dynamic Programming | 24 | 13% |
@@ -50,9 +50,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 82 |
+| [Array](Topics/array/) | 83 |
 | [Backtracking](Topics/backtracking/) | 13 |
-| [Binary Search](Topics/binary-search/) | 13 |
+| [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 5 |
 | [Binary Tree](Topics/binary-tree/) | 22 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 15 |
@@ -77,12 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 38 |
+| [Hash Table](Topics/hash-table/) | 39 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 20 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 42 |
+| [Math](Topics/math/) | 45 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |
@@ -98,14 +98,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
-| [Sorting](Topics/sorting/) | 24 |
+| [Sorting](Topics/sorting/) | 25 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 46 |
+| [String](Topics/string/) | 49 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 22 |
 | [Trie](Topics/trie/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 28 |
+| [Two Pointers](Topics/two-pointers/) | 29 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
 

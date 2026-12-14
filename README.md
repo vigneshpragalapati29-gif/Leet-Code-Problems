@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Hash Table
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Two Pointers
 |  |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0069-sqrtx) |
+## Matrix
+|  |
+| ------- |
+| [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 <!---LeetCode Topics End-->

@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-11T14:03:48.933Z",
+  "updatedAt": "2026-12-17T13:15:51.619Z",
   "problems": [
     {
       "frontendId": "20",
@@ -284,6 +284,26 @@
           "path": "0234-palindrome-linked-list/0234-palindrome-linked-list.cpp",
           "sha": "539fd04daec7fec6e1e54814ae9bfe9fbcb1b05b",
           "lastSyncedAt": "2026-12-11T13:58:55.447Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1544",
+      "title": "Make The String Great",
+      "slug": "make-the-string-great",
+      "problemName": "1544-make-the-string-great",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-the-string-great/",
+      "folderPath": "1544-make-the-string-great/",
+      "readmePath": "1544-make-the-string-great/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1544-make-the-string-great.py",
+          "path": "1544-make-the-string-great/1544-make-the-string-great.py",
+          "sha": "6ab49232c8e905e31a669ea6f3f5e052fd1a290d",
+          "lastSyncedAt": "2026-12-17T13:15:51.619Z"
         }
       ]
     }

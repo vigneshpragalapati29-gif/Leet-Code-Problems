@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0125-valid-palindrome) |
+| [1544-make-the-string-great](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1544-make-the-string-great) |
 ## Math
 |  |
 | ------- |
@@ -153,4 +154,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 | [1572-matrix-diagonal-sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1572-matrix-diagonal-sum) |
+## Stack
+|  |
+| ------- |
+| [1544-make-the-string-great](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1544-make-the-string-great) |
 <!---LeetCode Topics End-->

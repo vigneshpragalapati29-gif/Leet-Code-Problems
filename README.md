@@ -5,17 +5,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 190 | 100 | 65 | 25 |
+| 191 | 100 | 66 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 8 days | 29 |
+| 1 days | 8 days | 30 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-25 | 8 |
 | 2026-09-27 | 2 |
 | 2026-09-28 | 1 |
 | 2026-09-30 | 1 |
@@ -29,21 +28,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-09 | 1 |
 | 2026-12-11 | 2 |
 | 2026-12-17 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 82 | 43% |
-| String | 49 | 26% |
+| String | 50 | 26% |
 | Math | 44 | 23% |
-| Hash Table | 38 | 20% |
+| Hash Table | 39 | 20% |
 | Two Pointers | 28 | 15% |
+| Sorting | 25 | 13% |
 | Dynamic Programming | 24 | 13% |
-| Sorting | 24 | 13% |
 | Binary Tree | 22 | 12% |
 | Tree | 22 | 12% |
-| Linked List | 20 | 11% |
+| Linked List | 20 | 10% |
 
 ## Topics
 
@@ -62,7 +62,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Breadth-First Search](Topics/breadth-first-search/) | 8 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
-| [Counting](Topics/counting/) | 7 |
+| [Bucket Sort](Topics/bucket-sort/) | 1 |
+| [Counting](Topics/counting/) | 8 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 14 |
@@ -77,8 +78,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 39 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
+| [Hash Table](Topics/hash-table/) | 40 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 20 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -98,9 +99,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
-| [Sorting](Topics/sorting/) | 25 |
+| [Sorting](Topics/sorting/) | 26 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 50 |
+| [String](Topics/string/) | 51 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 22 |

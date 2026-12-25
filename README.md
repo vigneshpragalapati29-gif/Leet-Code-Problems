@@ -82,7 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 20 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 45 |
+| [Math](Topics/math/) | 46 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 3 |
 | [Merge Sort](Topics/merge-sort/) | 2 |

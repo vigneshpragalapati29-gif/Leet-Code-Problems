@@ -123,10 +123,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Sorting
 |  |
 | ------- |
+| [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0125-valid-palindrome) |
 | [0387-first-unique-character-in-a-string](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [1544-make-the-string-great](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1544-make-the-string-great) |
 ## Math
 |  |
@@ -173,4 +176,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->

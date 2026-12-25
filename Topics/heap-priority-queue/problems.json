@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-11T13:58:30.596Z",
+  "updatedAt": "2026-12-25T10:25:48.049Z",
   "problems": [
     {
       "frontendId": "23",
@@ -44,6 +44,26 @@
           "path": "0295-find-median-from-data-stream/0295-find-median-from-data-stream.cpp",
           "sha": "d79fa1bc6de01f9a0c9fe133748d42a4bccfee6b",
           "lastSyncedAt": "2026-12-11T13:58:30.596Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "0451-sort-characters-by-frequency/",
+      "readmePath": "0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0451-sort-characters-by-frequency.py",
+          "path": "0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
+          "sha": "b969aa2345228fd9757ea40ebc9fad4ba0423747",
+          "lastSyncedAt": "2026-12-25T10:25:48.049Z"
         }
       ]
     },

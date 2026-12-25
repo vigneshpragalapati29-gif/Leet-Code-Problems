@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T16:18:12.445Z",
+  "updatedAt": "2026-12-25T09:06:39.919Z",
   "problems": [
     {
       "frontendId": "1",
@@ -562,8 +562,8 @@
           "extension": ".py",
           "filename": "0387-first-unique-character-in-a-string.py",
           "path": "0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py",
-          "sha": "7307206d6b63903725f415617c226c58c86e719e",
-          "lastSyncedAt": "2026-12-11T13:54:14.211Z"
+          "sha": "eeabd1c1e93d3d2f6a8105406f6baad9f9fbfc5c",
+          "lastSyncedAt": "2026-12-25T09:06:39.919Z"
         }
       ]
     },

@@ -5,17 +5,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 191 | 100 | 66 | 25 |
+| 192 | 101 | 66 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 8 days | 30 |
+| 2 days | 8 days | 31 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-27 | 2 |
 | 2026-09-28 | 1 |
 | 2026-09-30 | 1 |
 | 2026-10-01 | 6 |
@@ -29,20 +28,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-11 | 2 |
 | 2026-12-17 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 82 | 43% |
+| Array | 83 | 43% |
 | String | 50 | 26% |
 | Math | 44 | 23% |
-| Hash Table | 39 | 20% |
+| Hash Table | 40 | 21% |
 | Two Pointers | 28 | 15% |
 | Sorting | 25 | 13% |
 | Dynamic Programming | 24 | 13% |
-| Binary Tree | 22 | 12% |
-| Tree | 22 | 12% |
+| Binary Tree | 22 | 11% |
+| Tree | 22 | 11% |
 | Linked List | 20 | 10% |
 
 ## Topics
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 83 |
+| [Array](Topics/array/) | 84 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 5 |
@@ -63,7 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
-| [Counting](Topics/counting/) | 8 |
+| [Counting](Topics/counting/) | 9 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 14 |
@@ -78,7 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 4 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 40 |
+| [Hash Table](Topics/hash-table/) | 41 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 20 |

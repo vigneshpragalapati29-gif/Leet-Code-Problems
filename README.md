@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0015-3sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0283-move-zeroes](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0283-move-zeroes) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0015-3sum) |
 | [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0283-move-zeroes) |
 ## String

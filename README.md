@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0018-4sum) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0018-4sum) |
@@ -200,4 +202,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->

@@ -1,8 +1,11 @@
 class Solution:
     def largestAltitude(self, gain: list[int]) -> int:
-        curr=0
-        maxc=0
+
+        ma=0
+        cur=0
         for i in range(len(gain)):
-            curr=curr+gain[i]
-            maxc=max(maxc,curr)
-        return maxc
+            cur=cur+gain[i]
+            ma=max(ma,cur)
+        return ma
+    
+            

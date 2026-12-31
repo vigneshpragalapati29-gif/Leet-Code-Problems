@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-31T09:58:34.422Z",
+  "updatedAt": "2026-12-31T10:22:12.440Z",
   "problems": [
     {
       "frontendId": "15",
@@ -104,6 +104,26 @@
           "path": "0049-group-anagrams/0049-group-anagrams.py",
           "sha": "f00209898d8228e46171b9217b8c11fb980d3f2a",
           "lastSyncedAt": "2026-12-11T13:33:32.362Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "0075-sort-colors/",
+      "readmePath": "0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0075-sort-colors.py",
+          "path": "0075-sort-colors/0075-sort-colors.py",
+          "sha": "c09f02dd26df96a234c73dbefd204e8cd80db648",
+          "lastSyncedAt": "2026-12-31T10:22:12.440Z"
         }
       ]
     },

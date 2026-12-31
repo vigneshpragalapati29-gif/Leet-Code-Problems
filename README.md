@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 193 | 102 | 66 | 25 |
+| 194 | 103 | 66 | 25 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-17 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 44% |
-| String | 50 | 26% |
+| Array | 84 | 43% |
+| String | 51 | 26% |
 | Math | 44 | 23% |
-| Hash Table | 40 | 21% |
+| Hash Table | 41 | 21% |
 | Two Pointers | 29 | 15% |
 | Sorting | 26 | 13% |
 | Dynamic Programming | 24 | 12% |
@@ -76,9 +76,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 5 |
+| [Greedy](Topics/greedy/) | 6 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 41 |
+| [Hash Table](Topics/hash-table/) | 42 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 20 |
@@ -101,7 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 51 |
+| [String](Topics/string/) | 52 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 22 |

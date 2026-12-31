@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 195 | 104 | 66 | 25 |
+| 196 | 104 | 67 | 25 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-17 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
-| 2026-12-31 | 3 |
+| 2026-12-31 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 85 | 44% |
+| Array | 86 | 44% |
 | String | 51 | 26% |
-| Math | 44 | 23% |
+| Math | 44 | 22% |
 | Hash Table | 41 | 21% |
-| Two Pointers | 30 | 15% |
-| Sorting | 27 | 14% |
+| Two Pointers | 31 | 16% |
+| Sorting | 28 | 14% |
 | Dynamic Programming | 24 | 12% |
 | Binary Tree | 22 | 11% |
 | Tree | 22 | 11% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 87 |
+| [Array](Topics/array/) | 88 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 5 |
@@ -61,7 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 8 |
 | [Brute-Force Search](Topics/brute-force-search/) | 1 |
-| [Bubble Sort](Topics/bubble-sort/) | 1 |
+| [Bubble Sort](Topics/bubble-sort/) | 2 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 9 |
 | [Counting Sort](Topics/counting-sort/) | 3 |
@@ -93,20 +93,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Prime Factorization](Topics/prime-factorization/) | 1 |
 | [Queue](Topics/queue/) | 2 |
+| [Quicksort](Topics/quicksort/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 17 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
-| [Sorting](Topics/sorting/) | 28 |
+| [Sorting](Topics/sorting/) | 29 |
 | [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 52 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 22 |
 | [Trie](Topics/trie/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 32 |
+| [Two Pointers](Topics/two-pointers/) | 33 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
 

@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-27T16:46:03.248Z",
+  "updatedAt": "2026-12-31T08:39:35.957Z",
   "problems": [
     {
       "frontendId": "15",
@@ -424,6 +424,26 @@
           "path": "0645-set-mismatch/0645-set-mismatch.py",
           "sha": "5ac149cc68204826a5f43b444b0ec302f7ff9edc",
           "lastSyncedAt": "2026-12-11T13:56:04.152Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0905-sort-array-by-parity.py",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.py",
+          "sha": "979eb021ed4b3252900a48bd133d284098217c19",
+          "lastSyncedAt": "2026-12-31T08:39:35.957Z"
         }
       ]
     },

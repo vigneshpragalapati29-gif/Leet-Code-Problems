@@ -5,7 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 194 | 103 | 66 | 25 |
+| 195 | 104 | 66 | 25 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-17 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
-| 2026-12-31 | 2 |
+| 2026-12-31 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 43% |
+| Array | 85 | 44% |
 | String | 51 | 26% |
 | Math | 44 | 23% |
 | Hash Table | 41 | 21% |
-| Two Pointers | 29 | 15% |
-| Sorting | 26 | 13% |
+| Two Pointers | 30 | 15% |
+| Sorting | 27 | 14% |
 | Dynamic Programming | 24 | 12% |
 | Binary Tree | 22 | 11% |
 | Tree | 22 | 11% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 86 |
+| [Array](Topics/array/) | 87 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 5 |
@@ -99,14 +99,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
-| [Sorting](Topics/sorting/) | 27 |
+| [Sorting](Topics/sorting/) | 28 |
 | [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 52 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 22 |
 | [Trie](Topics/trie/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 31 |
+| [Two Pointers](Topics/two-pointers/) | 32 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
 

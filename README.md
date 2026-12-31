@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1732-find-the-highest-altitude) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2404-most-frequent-even-element](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/2404-most-frequent-even-element) |
+| [2574-left-and-right-sum-differences](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
 | ------- |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1732-find-the-highest-altitude) |
+| [2574-left-and-right-sum-differences](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/2574-left-and-right-sum-differences) |
 ## Quicksort
 |  |
 | ------- |

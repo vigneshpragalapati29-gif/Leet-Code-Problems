@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0283-move-zeroes](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0922-sort-array-by-parity-ii) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 | [1480-running-sum-of-1d-array](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1572-matrix-diagonal-sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1572-matrix-diagonal-sum) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0018-4sum) |
 | [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
 | [0905-sort-array-by-parity](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0922-sort-array-by-parity-ii) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1329-sort-the-matrix-diagonally) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0922-sort-array-by-parity-ii) |
 ## String
 |  |
 | ------- |

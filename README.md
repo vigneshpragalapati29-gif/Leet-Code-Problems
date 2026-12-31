@@ -5,17 +5,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 192 | 101 | 66 | 25 |
+| 193 | 102 | 66 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 8 days | 31 |
+| 1 days | 8 days | 32 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-28 | 1 |
 | 2026-09-30 | 1 |
 | 2026-10-01 | 6 |
 | 2026-10-02 | 4 |
@@ -29,18 +28,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-17 | 1 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 83 | 43% |
+| Array | 84 | 44% |
 | String | 50 | 26% |
 | Math | 44 | 23% |
 | Hash Table | 40 | 21% |
-| Two Pointers | 28 | 15% |
-| Sorting | 25 | 13% |
-| Dynamic Programming | 24 | 13% |
+| Two Pointers | 29 | 15% |
+| Sorting | 26 | 13% |
+| Dynamic Programming | 24 | 12% |
 | Binary Tree | 22 | 11% |
 | Tree | 22 | 11% |
 | Linked List | 20 | 10% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 85 |
+| [Array](Topics/array/) | 86 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 5 |
@@ -99,14 +99,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
-| [Sorting](Topics/sorting/) | 26 |
+| [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 51 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Tree](Topics/tree/) | 22 |
 | [Trie](Topics/trie/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 30 |
+| [Two Pointers](Topics/two-pointers/) | 31 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
 

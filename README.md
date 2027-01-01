@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0205-isomorphic-strings) |
 | [0387-first-unique-character-in-a-string](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/vigneshpragalapati29-gif/Leet-Code-Problems/tree/master/0451-sort-characters-by-frequency) |
